@@ -1,15 +1,17 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.8.3 (2 Dec 2026).
+Working title only. Prototype v0.9.0 (2 Dec 2026).
 
 ## Next
 - Background music #blocker — Playgama 3.3.1: the game needs background music as well as sound effects. A Suno track, streamed like Clean Sweep's.
 - Name check #blocker — "Jetpack" is a working title. Check web, app stores and UK IPO classes 9/41/42 before any public build.
 
 ## Doing
+- More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
-- More courses with rising difficulty #blocker — Playgama 3.1.2 wants increasing difficulty; goes with the environment types.
+- Level 1 art pass in the sports-event look #art — Replace the grey-box: ground stripes and fields, a river under the bridge, crowd, banners, better gantry and stands.
+- Point-to-point course for a later level #later — Agreed: loops first; point to point later.
 - Progression and economy #blocker — Jetpack classes upgrade lean, thrust and boost; reward unlocks for helmets, suits and packs. Packs are looks-only today.
 - Interstitial ads between races #blocker — Playgama 2.1.2. The shell already pauses sound and play around ads.
 - Tutorial / onboarding #blocker — Teach the controls by playing, not text (Playgama 3.1.3). Easy mode's guide line is a start.
@@ -24,6 +26,9 @@ Working title only. Prototype v0.8.3 (2 Dec 2026).
 - Live multiplayer races #later
 
 ## Done
+- Levels: prototype kept as level 0; level 1 Meadow Cup loop with pylon gates, hill and bridge #tech — v0.9.0
+- Pylon gates designed as the ring's sibling (same orange tube on banded pylons) #art — v0.9.0
+- World look agreed: sports event; course layout rules (hub start/finish, sections round features) #art — v0.9.0
 - Grey-box prototype (three.js + TypeScript) #tech — v0.1
 - Pilot models, figures, sizes and locker #art
 - Guidance by difficulty: brackets, guide line, edge arrow #polish

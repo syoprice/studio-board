@@ -1,0 +1,33 @@
+# Jetpack
+Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
+Working title only. Prototype v0.8.3 (2 Dec 2026).
+
+## Next
+- Background music #blocker — Playgama 3.3.1: the game needs background music as well as sound effects. A Suno track, streamed like Clean Sweep's.
+- Name check #blocker — "Jetpack" is a working title. Check web, app stores and UK IPO classes 9/41/42 before any public build.
+
+## Doing
+
+## Backlog
+- More courses with rising difficulty #blocker — Playgama 3.1.2 wants increasing difficulty; goes with the environment types.
+- Progression and economy #blocker — Jetpack classes upgrade lean, thrust and boost; reward unlocks for helmets, suits and packs. Packs are looks-only today.
+- Interstitial ads between races #blocker — Playgama 2.1.2. The shell already pauses sound and play around ads.
+- Tutorial / onboarding #blocker — Teach the controls by playing, not text (Playgama 3.1.3). Easy mode's guide line is a start.
+- Star box visuals #polish — "Box needs some work."
+- Tune stars on device #polish — Is 2 s per star right? Is the third star too far out?
+- Camera collision #polish — Stop the camera clipping through pillars and hills.
+- Billboards with placeholder art #polish — On the whiteboard; could later carry in-game ads.
+- Load models as separate files #tech — Main file is at 93% of its 1,100 KiB budget. Split models out when environments arrive; maybe trim three.js.
+- Music vs the silent switch inside YouTube #tech — Music played as media ignores the iPhone switch; check before YouTube certification (Clean Sweep too).
+- Merge jetpack-prototype into main #tech
+- Async ghost races against other players #later — Ghosts already run on the deterministic sim.
+- Live multiplayer races #later
+
+## Done
+- Grey-box prototype (three.js + TypeScript) #tech — v0.1
+- Pilot models, figures, sizes and locker #art
+- Guidance by difficulty: brackets, guide line, edge arrow #polish
+- Stars in boxes (no landing needed); boost gates parked for later levels #polish
+- Thrust sound from ElevenLabs, seamless loop #audio
+- Silent switch handled per platform (respected on YouTube) #tech — v0.8.2
+- Dropped the cut-off sound; gentler thrust release #audio — v0.8.3

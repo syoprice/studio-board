@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio board</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a working studio wall, calm and dense, read at a glance.
+   IDEA: index cards pinned in four lanes on a whiteboard rail.
+   PICTURE: the board itself, at the top, under a modest title.
+   COLOUR and TYPE: white wall, ink cards, one hue per tag; Archivo titles, Inter text.
+   LAYOUT: tabs per project, tag filters, four lanes that scroll sideways on a phone. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#eef0f2,#121417);--lane:light-dark(#e2e6ea,#1b1f24);--card:light-dark(#fff,#242a31);
+ --ink:light-dark(#15181c,#eef1f4);--mute:light-dark(#5b636d,#9aa4af);--line:light-dark(#cfd5db,#323a43);
+ --acc:light-dark(#0b6bcb,#5aa9ff);
+ --blocker:#d1373b;--polish:#0f8a7e;--tech:#5b5fc7;--audio:#c2740a;--art:#b03a8c;--later:#6b7480;--release:#2e8b3e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+header{padding:20px max(4vw,16px) 8px}
+h1{font:800 clamp(26px,4vw,36px)/1.05 Archivo,system-ui,sans-serif;margin:0 0 4px;text-wrap:balance}
+.about{color:var(--mute);margin:0;font-size:14px}
+.tabs,.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.tabs a,.chips button{font:600 14px Inter,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);
+ border-radius:999px;padding:9px 14px;min-height:40px;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.tabs a[aria-current=page]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.chips button i,.tag i{width:9px;height:9px;border-radius:50%;display:inline-block;background:var(--c)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+main{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding:14px max(4vw,16px) 28px;align-items:start}
+.lane{background:var(--lane);border-radius:14px;padding:12px}
+.lane h2{font:700 16px Archivo,sans-serif;margin:2px 4px 10px;display:flex;justify-content:space-between}
+.lane h2 span{color:var(--mute);font:500 14px Inter,sans-serif}
+.card{background:var(--card);border-radius:10px;padding:11px 12px 12px;margin-bottom:9px;border-left:4px solid var(--c,var(--line));
+ box-shadow:0 1px 0 var(--line)}
+.card h3{font:600 15px/1.35 Inter,sans-serif;margin:0}
+.card p{margin:5px 0 0;color:var(--mute);font-size:13.5px;line-height:1.45}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:12.5px;color:var(--mute);display:inline-flex;align-items:center;gap:5px}
+.empty{color:var(--mute);font-size:13.5px;margin:4px 4px 6px}
+.lane.done .card{opacity:.72}
+footer{color:var(--mute);font-size:13px;padding:0 max(4vw,16px) 28px}
+@media(max-width:900px){main{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(260px,82%);overflow-x:auto;scroll-snap-type:x mandatory}
+ .lane{scroll-snap-align:start}}
+@media(prefers-reduced-motion:no-preference){.card{transition:opacity .15s}}
+</style>
+</head>
+<body>
+<header>
+ <h1 id="title">Studio board</h1>
+ <p class="about" id="about"></p>
+ <nav class="tabs" id="tabs" aria-label="Projects"></nav>
+ <div class="chips" id="chips" role="group" aria-label="Filter by tag"></div>
+</header>
+<main id="board" aria-live="polite"></main>
+<footer id="foot">Edit a project's file in <code>boards/</code> of the studio-board repo (or ask Claude), then run <code>python tools/build.py</code>.</footer>
+<script>
+{
+const DATA = /*DATA*/null;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const known = ['blocker','polish','tech','audio','art','later','release'];
+const col = t => known.indexOf(t) >= 0 ? 'var(--' + t + ')' : 'var(--mute)';
+let filter = null;
+
+function current() {
+  const id = location.hash.slice(1);
+  return DATA.boards.find(b => b.id === id) || DATA.boards[0];
+}
+
+function render() {
+  const b = current();
+  document.getElementById('title').textContent = b.name;
+  document.getElementById('about').textContent = b.about.join(' · ');
+  document.title = b.name + ' board';
+  document.getElementById('tabs').innerHTML = DATA.boards.map(x =>
+    '<a href="#' + esc(x.id) + '"' + (x === b ? ' aria-current="page"' : '') + '>' + esc(x.name) + '</a>').join('');
+  const tags = [];
+  DATA.columns.forEach(c => b.columns[c].forEach(k => k.tags.forEach(t => { if (tags.indexOf(t) < 0) tags.push(t); })));
+  if (filter && tags.indexOf(filter) < 0) filter = null;
+  document.getElementById('chips').innerHTML = tags.map(t =>
+    '<button type="button" data-tag="' + esc(t) + '" aria-pressed="' + (filter === t) + '" style="--c:' + col(t) + '"><i></i>' + esc(t) + '</button>').join('');
+  document.getElementById('board').innerHTML = DATA.columns.map(c => {
+    const cards = b.columns[c].filter(k => !filter || k.tags.indexOf(filter) >= 0);
+    return '<section class="lane' + (c === 'Done' ? ' done' : '') + '"><h2>' + esc(c) + '<span>' + cards.length + '</span></h2>' +
+      (cards.length ? cards.map(k =>
+        '<article class="card" style="--c:' + col(k.tags[0] || '') + '"><h3>' + esc(k.title) + '</h3>' +
+        (k.note ? '<p>' + esc(k.note) + '</p>' : '') +
+        (k.tags.length ? '<div class="tags">' + k.tags.map(t => '<span class="tag" style="--c:' + col(t) + '"><i></i>' + esc(t) + '</span>').join('') + '</div>' : '') +
+        '</article>').join('') : '<p class="empty">' + (filter ? 'Nothing tagged ' + esc(filter) + '.' : 'Nothing here.') + '</p>') +
+      '</section>';
+  }).join('');
+}
+
+document.getElementById('chips').addEventListener('click', e => {
+  const btn = e.target.closest('button');
+  if (!btn) return;
+  filter = filter === btn.dataset.tag ? null : btn.dataset.tag;
+  render();
+});
+addEventListener('hashchange', () => { filter = null; render(); });
+render();
+}
+</script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.9.4 (2 Dec 2026). Sound style: cute and playful.
+Working title only. Prototype v0.10.0 (2 Dec 2026). Sound style: cute and playful.
 
 ## Next
 - Background music #blocker — Playgama 3.3.1: the game needs background music as well as sound effects. A Suno track, streamed like Clean Sweep's.
@@ -10,6 +10,7 @@ Working title only. Prototype v0.9.4 (2 Dec 2026). Sound style: cute and playful
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Decide: keep level 2's world, trim level 1 #tech — Level 1 kept for comparison for now.
 - Level 1 art pass in the sports-event look #art — Replace the grey-box: ground stripes and fields, a river under the bridge, crowd, banners, better gantry and stands.
 - Point-to-point course for a later level #later — Agreed: loops first; point to point later.
 - Progression and economy #blocker — Jetpack classes upgrade lean, thrust and boost; reward unlocks for helmets, suits and packs. Packs are looks-only today.
@@ -28,6 +29,7 @@ Working title only. Prototype v0.9.4 (2 Dec 2026). Sound style: cute and playful
 - Live multiplayer races #later
 
 ## Done
+- Level 2: Meadow Cup with a structured world (road, river, hedged fields, woods, farm) #art — v0.10.0
 - Touchdown sound: springy cartoon bonk #audio — v0.9.4
 - Every touchdown mid-race adds 2 s (not the finish) #tech — v0.9.3
 - Countdown sounds: beep on 3, 2, 1 and a GO (ElevenLabs) #audio — v0.9.2

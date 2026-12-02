@@ -1,9 +1,8 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.9.3 (2 Dec 2026).
+Working title only. Prototype v0.9.4 (2 Dec 2026). Sound style: cute and playful.
 
 ## Next
-- Touchdown penalty sound #audio — ElevenLabs clip to come; plays with the +2 s message.
 - Background music #blocker — Playgama 3.3.1: the game needs background music as well as sound effects. A Suno track, streamed like Clean Sweep's.
 - Name check #blocker — "Jetpack" is a working title. Check web, app stores and UK IPO classes 9/41/42 before any public build.
 
@@ -23,11 +22,13 @@ Working title only. Prototype v0.9.3 (2 Dec 2026).
 - Load models as separate files #tech — Main file is at 93% of its 1,100 KiB budget. Split models out when environments arrive; maybe trim three.js.
 - Music vs the silent switch inside YouTube #tech — Music played as media ignores the iPhone switch; check before YouTube certification (Clean Sweep too).
 - Merge jetpack-prototype into main #tech
+- Playful countdown set (marimba or bubbly blips, rising GO) #audio — Current beeps are more clinical than the cute style.
 - Crowd cheer for landing in front of the stands #audio — Optional ElevenLabs clip, with the finish.
 - Async ghost races against other players #later — Ghosts already run on the deterministic sim.
 - Live multiplayer races #later
 
 ## Done
+- Touchdown sound: springy cartoon bonk #audio — v0.9.4
 - Every touchdown mid-race adds 2 s (not the finish) #tech — v0.9.3
 - Countdown sounds: beep on 3, 2, 1 and a GO (ElevenLabs) #audio — v0.9.2
 - Meadow Cup scenery: lake and barn with silo in the middle of the loop #art — v0.9.1

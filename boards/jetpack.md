@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.9.1 (2 Dec 2026).
+Working title only. Prototype v0.9.2 (2 Dec 2026).
 
 ## Next
 - Background music #blocker — Playgama 3.3.1: the game needs background music as well as sound effects. A Suno track, streamed like Clean Sweep's.
@@ -22,10 +22,12 @@ Working title only. Prototype v0.9.1 (2 Dec 2026).
 - Load models as separate files #tech — Main file is at 93% of its 1,100 KiB budget. Split models out when environments arrive; maybe trim three.js.
 - Music vs the silent switch inside YouTube #tech — Music played as media ignores the iPhone switch; check before YouTube certification (Clean Sweep too).
 - Merge jetpack-prototype into main #tech
+- Crowd cheer for landing in front of the stands #audio — Optional ElevenLabs clip, with the finish.
 - Async ghost races against other players #later — Ghosts already run on the deterministic sim.
 - Live multiplayer races #later
 
 ## Done
+- Countdown sounds: beep on 3, 2, 1 and a GO (ElevenLabs) #audio — v0.9.2
 - Meadow Cup scenery: lake and barn with silo in the middle of the loop #art — v0.9.1
 - Levels: prototype kept as level 0; level 1 Meadow Cup loop with pylon gates, hill and bridge #tech — v0.9.0
 - Pylon gates designed as the ring's sibling (same orange tube on banded pylons) #art — v0.9.0

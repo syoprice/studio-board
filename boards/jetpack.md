@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.11.3 (3 Dec 2026). Sound style: cute and playful.
+Working title only. Prototype v0.11.4 (3 Dec 2026). Sound style: cute and playful.
 
 ## Next
 - Split models out of index.html #tech — Main file at 96% of budget; needed before more art.
@@ -11,6 +11,7 @@ Working title only. Prototype v0.11.3 (3 Dec 2026). Sound style: cute and playfu
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- iPad has no sound (old iPad, iPadOS 17.7.11) #blocker — Parked 3 Dec. Sounds load (10/10) but session stays 'auto'. v0.11.4 adds a Test sound button and a fuller sound line: read it, and compare Clean Sweep, a YouTube video, Safari vs the Claude app.
 - Decide: keep level 2's world, trim level 1 #tech — Level 1 kept for comparison for now.
 - Level 1 art pass in the sports-event look #art — Replace the grey-box: ground stripes and fields, a river under the bridge, crowd, banners, better gantry and stands.
 - Point-to-point course for a later level #later — Agreed: loops first; point to point later.
@@ -31,7 +32,6 @@ Working title only. Prototype v0.11.3 (3 Dec 2026). Sound style: cute and playfu
 - Live multiplayer races #later
 
 ## Done
-- iPad sound: playback session re-asked on every tap (needs checking on the iPad) #tech — v0.11.3
 - Crowd at the finish (applause, cheer, big cheer by result) and a skimming loop #audio — v0.11.2
 - Splash sound: comedy belly-flop #audio — v0.11.1
 - Water hazard: skim the surface, sink deeper and get rescued to the bank (3 s, clock running) #tech — v0.11.0

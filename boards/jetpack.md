@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.10.2 (3 Dec 2026). Sound style: cute and playful.
+Working title only. Prototype v0.10.3 (3 Dec 2026). Sound style: cute and playful.
 
 ## Next
 - Split models out of index.html #tech — Main file at 96% of budget; needed before more art.
@@ -30,6 +30,7 @@ Working title only. Prototype v0.10.2 (3 Dec 2026). Sound style: cute and playfu
 - Live multiplayer races #later
 
 ## Done
+- Fixed flicker where the river meets the lake #art — v0.10.3
 - Level 2 bridge joins the lane: ramps, deck, parapets, piers; gate kept underneath #art — v0.10.2
 - Trees, tents and hedges solid; grandstand polished (tiers, crowd, sponsor boards, roof) #art — v0.10.1
 - Level 2: Meadow Cup with a structured world (road, river, hedged fields, woods, farm) #art — v0.10.0

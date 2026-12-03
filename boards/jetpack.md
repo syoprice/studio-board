@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.12.0 (3 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.12.1 (3 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune level 2 racer times and catch-up by playing #polish — Gold 62, silver 72, bronze 86 (placeholders); catch-up 0.3.
@@ -34,6 +34,7 @@ Working title only. Prototype v0.12.0 (3 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Starting line: chequered, behind the start circle, four slots evenly spaced (Goldie, Sia, you, Bo) #art — v0.12.1
 - Rival racers on level 2: Bo, Sia, Goldie are the medals; place on HUD; catch-up; per-level unlocks (off for now) #tech — v0.12.0
 - Crowd at the finish (applause, cheer, big cheer by result) and a skimming loop #audio — v0.11.2
 - Splash sound: comedy belly-flop #audio — v0.11.1

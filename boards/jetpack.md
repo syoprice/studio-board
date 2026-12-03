@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.11.1 (3 Dec 2026). Sound style: cute and playful.
+Working title only. Prototype v0.11.2 (3 Dec 2026). Sound style: cute and playful.
 
 ## Next
 - Split models out of index.html #tech — Main file at 96% of budget; needed before more art.
@@ -25,14 +25,13 @@ Working title only. Prototype v0.11.1 (3 Dec 2026). Sound style: cute and playfu
 - Music vs the silent switch inside YouTube #tech — Music played as media ignores the iPhone switch; check before YouTube certification (Clean Sweep too).
 - Merge jetpack-prototype into main #tech
 - Playful countdown set (marimba or bubbly blips, rising GO) #audio — Current beeps are more clinical than the cute style.
-- Crowd cheer for landing in front of the stands #audio — Optional ElevenLabs clip, with the finish.
 - Tune hazard rules per difficulty (e.g. Hard: any touch sinks) #later — All three skim for now.
 - Lava or other hazards on later levels #later — Hazard rules are per kind; add look and sound.
-- Skim spray loop sound #audio — Optional; prompt given 3 Dec.
 - Async ghost races against other players #later — Ghosts already run on the deterministic sim.
 - Live multiplayer races #later
 
 ## Done
+- Crowd at the finish (applause, cheer, big cheer by result) and a skimming loop #audio — v0.11.2
 - Splash sound: comedy belly-flop #audio — v0.11.1
 - Water hazard: skim the surface, sink deeper and get rescued to the bank (3 s, clock running) #tech — v0.11.0
 - Fixed flicker where the river meets the lake #art — v0.10.3

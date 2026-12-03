@@ -1,8 +1,10 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.12.1 (3 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.13.0 (3 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
+- Easier opening levels before today's level 2 (which moves to level 3 or 4) #blocker — Gentle turns, no water, a friendly bronze racer.
+- Coin, coins-counting and upgrade sounds #audio — ElevenLabs prompts given 3 Dec.
 - Tune level 2 racer times and catch-up by playing #polish — Gold 62, silver 72, bronze 86 (placeholders); catch-up 0.3.
 - Name and look the racers #art — Bo, Sia, Goldie are placeholders.
 - Split models out of index.html #tech — Main file at 96% of budget; needed before more art.
@@ -17,6 +19,7 @@ Working title only. Prototype v0.12.1 (3 Dec 2026). Guideline: sticky (playbook 
 - Decide: keep level 2's world, trim level 1 #tech — Level 1 kept for comparison for now.
 - Level 1 art pass in the sports-event look #art — Replace the grey-box: ground stripes and fields, a river under the bridge, crowd, banners, better gantry and stands.
 - Point-to-point course for a later level #later — Agreed: loops first; point to point later.
+- Reward system step 3: more packs (Racer, Glider, Lifter) with their own upgrades, cosmetics for coins, daily first-race bonus, rewarded 'double coins' #tech — Step 1 done in v0.13.0.
 - Progression and economy #blocker — Per-level unlock (at least bronze) is built; switch on with the real level order. Jetpack classes upgrade lean, thrust and boost; reward unlocks for helmets, suits and packs. Packs are looks-only today.
 - Interstitial ads between races #blocker — Playgama 2.1.2. The shell already pauses sound and play around ads.
 - Tutorial / onboarding #blocker — Teach the controls by playing, not text (Playgama 3.1.3). Easy mode's guide line is a start.
@@ -28,12 +31,14 @@ Working title only. Prototype v0.12.1 (3 Dec 2026). Guideline: sticky (playbook 
 - Music vs the silent switch inside YouTube #tech — Music played as media ignores the iPhone switch; check before YouTube certification (Clean Sweep too).
 - Merge jetpack-prototype into main #tech
 - Playful countdown set (marimba or bubbly blips, rising GO) #audio — Current beeps are more clinical than the cute style.
+- Boost as its own unlock (meter, button, upgrade) #later — Agreed 3 Dec: after the basics.
 - Tune hazard rules per difficulty (e.g. Hard: any touch sinks) #later — All three skim for now.
 - Lava or other hazards on later levels #later — Hazard rules are per kind; add look and sound.
 - Async ghost races against other players #later — Ghosts already run on the deterministic sim.
 - Live multiplayer races #later
 
 ## Done
+- Reward system step 1: coins every race, coin trails, Starter pack upgrades (Thrust, Lean, Handling x3), results with near miss and next-upgrade bar #tech — v0.13.0
 - Starting line: chequered, behind the start circle, four slots evenly spaced (Goldie, Sia, you, Bo) #art — v0.12.1
 - Rival racers on level 2: Bo, Sia, Goldie are the medals; place on HUD; catch-up; per-level unlocks (off for now) #tech — v0.12.0
 - Crowd at the finish (applause, cheer, big cheer by result) and a skimming loop #audio — v0.11.2

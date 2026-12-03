@@ -1,13 +1,12 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.13.0 (3 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.14.0 (3 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
-- Easier opening levels before today's level 2 (which moves to level 3 or 4) #blocker — Gentle turns, no water, a friendly bronze racer.
 - Coin, coins-counting and upgrade sounds #audio — ElevenLabs prompts given 3 Dec.
-- Tune level 2 racer times and catch-up by playing #polish — Gold 62, silver 72, bronze 86 (placeholders); catch-up 0.3.
+- Tune racer times and catch-up on all four levels by playing #polish — Medals set from autopilot times (L1 38/45/58, L2 50/59/72, L3 52/61/75, L4 62/72/86).
 - Name and look the racers #art — Bo, Sia, Goldie are placeholders.
-- Split models out of index.html #tech — Main file at 96% of budget; needed before more art.
+- Split models out of index.html #tech — Main file at 99% of budget (v0.14.0); needed before any more content.
 - Background music #blocker — Playgama 3.3.1: the game needs background music as well as sound effects. A Suno track, streamed like Clean Sweep's.
 - Name check #blocker — "Jetpack" is a working title. Check web, app stores and UK IPO classes 9/41/42 before any public build.
 
@@ -15,14 +14,16 @@ Working title only. Prototype v0.13.0 (3 Dec 2026). Guideline: sticky (playbook 
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Jetpack class upgrades and reward unlocks for helmets, suits and packs #tech — Packs are looks-only today; ties into reward step 3.
+- Level 2 (Over the Farm) runs about as long as level 3 #polish — 59 s vs 61 s; trim if it feels like a step back.
+- Show a flow score in the level plans tool #tech — Scratch scripts in the session scored routes (line-following %, landmarks on turns); move into the repo if more levels are planned this way.
 - iPad has no sound (old iPad, iPadOS 17.7.11) #blocker — Parked 3 Dec. Sounds load (10/10) but session stays 'auto'. v0.11.4 adds a Test sound button and a fuller sound line: read it, and compare Clean Sweep, a YouTube video, Safari vs the Claude app.
 - Decide: keep level 2's world, trim level 1 #tech — Level 1 kept for comparison for now.
 - Level 1 art pass in the sports-event look #art — Replace the grey-box: ground stripes and fields, a river under the bridge, crowd, banners, better gantry and stands.
 - Point-to-point course for a later level #later — Agreed: loops first; point to point later.
 - Reward system step 3: more packs (Racer, Glider, Lifter) with their own upgrades, cosmetics for coins, daily first-race bonus, rewarded 'double coins' #tech — Step 1 done in v0.13.0.
-- Progression and economy #blocker — Per-level unlock (at least bronze) is built; switch on with the real level order. Jetpack classes upgrade lean, thrust and boost; reward unlocks for helmets, suits and packs. Packs are looks-only today.
 - Interstitial ads between races #blocker — Playgama 2.1.2. The shell already pauses sound and play around ads.
-- Tutorial / onboarding #blocker — Teach the controls by playing, not text (Playgama 3.1.3). Easy mode's guide line is a start.
+- Tutorial / onboarding: check on a phone #blocker — v0.14.0 has first-race tips and the guide line on level 1. Check they teach by playing (Playgama 3.1.3) and tune wording and timing.
 - Star box visuals #polish — "Box needs some work."
 - Tune stars on device #polish — Is 2 s per star right? Is the third star too far out?
 - Camera collision #polish — Stop the camera clipping through pillars and hills.
@@ -38,6 +39,9 @@ Working title only. Prototype v0.13.0 (3 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Easier opening levels: First Flight, Over the Farm, River Run in the Meadow Cup valley, routed along its lines; Meadow Cup is level 4 #blocker — v0.14.0
+- Bronze unlocks the next level, unlock line and Next level button; test levels behind a switch #tech — v0.14.0
+- First-race hints, configurable per level: text tips and a forced guide line #polish — v0.14.0
 - Reward system step 1: coins every race, coin trails, Starter pack upgrades (Thrust, Lean, Handling x3), results with near miss and next-upgrade bar #tech — v0.13.0
 - Starting line: chequered, behind the start circle, four slots evenly spaced (Goldie, Sia, you, Bo) #art — v0.12.1
 - Rival racers on level 2: Bo, Sia, Goldie are the medals; place on HUD; catch-up; per-level unlocks (off for now) #tech — v0.12.0

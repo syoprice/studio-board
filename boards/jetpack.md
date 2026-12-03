@@ -1,8 +1,9 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.10.4 (3 Dec 2026). Sound style: cute and playful.
+Working title only. Prototype v0.11.0 (3 Dec 2026). Sound style: cute and playful.
 
 ## Next
+- Splash sound (and maybe a skim spray loop) #audio — ElevenLabs prompts given 3 Dec.
 - Split models out of index.html #tech — Main file at 96% of budget; needed before more art.
 - Background music #blocker — Playgama 3.3.1: the game needs background music as well as sound effects. A Suno track, streamed like Clean Sweep's.
 - Name check #blocker — "Jetpack" is a working title. Check web, app stores and UK IPO classes 9/41/42 before any public build.
@@ -26,10 +27,13 @@ Working title only. Prototype v0.10.4 (3 Dec 2026). Sound style: cute and playfu
 - Merge jetpack-prototype into main #tech
 - Playful countdown set (marimba or bubbly blips, rising GO) #audio — Current beeps are more clinical than the cute style.
 - Crowd cheer for landing in front of the stands #audio — Optional ElevenLabs clip, with the finish.
+- Tune hazard rules per difficulty (e.g. Hard: any touch sinks) #later — All three skim for now.
+- Lava or other hazards on later levels #later — Hazard rules are per kind; add look and sound.
 - Async ghost races against other players #later — Ghosts already run on the deterministic sim.
 - Live multiplayer races #later
 
 ## Done
+- Water hazard: skim the surface, sink deeper and get rescued to the bank (3 s, clock running) #tech — v0.11.0
 - Fixed flicker where the river meets the lake #art — v0.10.3
 - Cleared the river mouth (hedge, reeds, trees) #art — v0.10.4
 - Level 2 bridge joins the lane: ramps, deck, parapets, piers; gate kept underneath #art — v0.10.2

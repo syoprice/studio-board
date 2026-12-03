@@ -1,8 +1,9 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.10.1 (3 Dec 2026). Sound style: cute and playful.
+Working title only. Prototype v0.10.2 (3 Dec 2026). Sound style: cute and playful.
 
 ## Next
+- Split models out of index.html #tech — Main file at 96% of budget; needed before more art.
 - Background music #blocker — Playgama 3.3.1: the game needs background music as well as sound effects. A Suno track, streamed like Clean Sweep's.
 - Name check #blocker — "Jetpack" is a working title. Check web, app stores and UK IPO classes 9/41/42 before any public build.
 
@@ -20,7 +21,7 @@ Working title only. Prototype v0.10.1 (3 Dec 2026). Sound style: cute and playfu
 - Tune stars on device #polish — Is 2 s per star right? Is the third star too far out?
 - Camera collision #polish — Stop the camera clipping through pillars and hills.
 - Billboards with placeholder art #polish — On the whiteboard; could later carry in-game ads.
-- Load models as separate files #tech — Main file is at 93% of its 1,100 KiB budget. Split models out when environments arrive; maybe trim three.js.
+- Load models as separate files #tech — Main file is at 96% of its 1,100 KiB budget (v0.10.2). Split models out when environments arrive; maybe trim three.js.
 - Music vs the silent switch inside YouTube #tech — Music played as media ignores the iPhone switch; check before YouTube certification (Clean Sweep too).
 - Merge jetpack-prototype into main #tech
 - Playful countdown set (marimba or bubbly blips, rising GO) #audio — Current beeps are more clinical than the cute style.
@@ -29,6 +30,7 @@ Working title only. Prototype v0.10.1 (3 Dec 2026). Sound style: cute and playfu
 - Live multiplayer races #later
 
 ## Done
+- Level 2 bridge joins the lane: ramps, deck, parapets, piers; gate kept underneath #art — v0.10.2
 - Trees, tents and hedges solid; grandstand polished (tiers, crowd, sponsor boards, roof) #art — v0.10.1
 - Level 2: Meadow Cup with a structured world (road, river, hedged fields, woods, farm) #art — v0.10.0
 - Touchdown sound: springy cartoon bonk #audio — v0.9.4

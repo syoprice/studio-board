@@ -1,8 +1,10 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.11.4 (3 Dec 2026). Sound style: cute and playful.
+Working title only. Prototype v0.12.0 (3 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
+- Tune level 2 racer times and catch-up by playing #polish — Gold 62, silver 72, bronze 86 (placeholders); catch-up 0.3.
+- Name and look the racers #art — Bo, Sia, Goldie are placeholders.
 - Split models out of index.html #tech — Main file at 96% of budget; needed before more art.
 - Background music #blocker — Playgama 3.3.1: the game needs background music as well as sound effects. A Suno track, streamed like Clean Sweep's.
 - Name check #blocker — "Jetpack" is a working title. Check web, app stores and UK IPO classes 9/41/42 before any public build.
@@ -15,7 +17,7 @@ Working title only. Prototype v0.11.4 (3 Dec 2026). Sound style: cute and playfu
 - Decide: keep level 2's world, trim level 1 #tech — Level 1 kept for comparison for now.
 - Level 1 art pass in the sports-event look #art — Replace the grey-box: ground stripes and fields, a river under the bridge, crowd, banners, better gantry and stands.
 - Point-to-point course for a later level #later — Agreed: loops first; point to point later.
-- Progression and economy #blocker — Jetpack classes upgrade lean, thrust and boost; reward unlocks for helmets, suits and packs. Packs are looks-only today.
+- Progression and economy #blocker — Per-level unlock (at least bronze) is built; switch on with the real level order. Jetpack classes upgrade lean, thrust and boost; reward unlocks for helmets, suits and packs. Packs are looks-only today.
 - Interstitial ads between races #blocker — Playgama 2.1.2. The shell already pauses sound and play around ads.
 - Tutorial / onboarding #blocker — Teach the controls by playing, not text (Playgama 3.1.3). Easy mode's guide line is a start.
 - Star box visuals #polish — "Box needs some work."
@@ -32,6 +34,7 @@ Working title only. Prototype v0.11.4 (3 Dec 2026). Sound style: cute and playfu
 - Live multiplayer races #later
 
 ## Done
+- Rival racers on level 2: Bo, Sia, Goldie are the medals; place on HUD; catch-up; per-level unlocks (off for now) #tech — v0.12.0
 - Crowd at the finish (applause, cheer, big cheer by result) and a skimming loop #audio — v0.11.2
 - Splash sound: comedy belly-flop #audio — v0.11.1
 - Water hazard: skim the surface, sink deeper and get rescued to the bank (3 s, clock running) #tech — v0.11.0

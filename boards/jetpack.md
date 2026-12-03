@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.11.2 (3 Dec 2026). Sound style: cute and playful.
+Working title only. Prototype v0.11.3 (3 Dec 2026). Sound style: cute and playful.
 
 ## Next
 - Split models out of index.html #tech — Main file at 96% of budget; needed before more art.
@@ -31,6 +31,7 @@ Working title only. Prototype v0.11.2 (3 Dec 2026). Sound style: cute and playfu
 - Live multiplayer races #later
 
 ## Done
+- iPad sound: playback session re-asked on every tap (needs checking on the iPad) #tech — v0.11.3
 - Crowd at the finish (applause, cheer, big cheer by result) and a skimming loop #audio — v0.11.2
 - Splash sound: comedy belly-flop #audio — v0.11.1
 - Water hazard: skim the surface, sink deeper and get rescued to the bank (3 s, clock running) #tech — v0.11.0

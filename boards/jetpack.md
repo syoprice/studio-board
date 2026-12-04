@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.17.1 (4 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.17.2 (4 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Rework upgrades so every level helps #blocker — Autopilot: Thrust III gives nothing, Handling III is slower on Meadow Cup. Proposal: thrust raises top speed, handling steadies, percentage steps, pipeline check. Waiting for a yes.
@@ -43,6 +43,7 @@ Working title only. Prototype v0.17.1 (4 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Podium celebration for 3rd place or better; "Course complete!" with coins otherwise #polish — v0.17.2
 - Gentler mouse steering on computers: longer drag for full steer and a steering curve, per device type #polish — v0.17.1
 - Base settings per device type (phone, tablet, computer), editable in the build config with shipped and upgraded values; menu coins refresh after buying #tech — v0.17.0
 - Smoother level carousel: no 3D drawing under the menu, transform-only card sizing #polish — v0.16.1

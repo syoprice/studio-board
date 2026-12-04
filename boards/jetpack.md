@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.14.0 (3 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.14.1 (4 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Coin, coins-counting and upgrade sounds #audio — ElevenLabs prompts given 3 Dec.
@@ -39,6 +39,7 @@ Working title only. Prototype v0.14.0 (3 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- First Flight's coins between every other pair of rings, none off the start line #polish — v0.14.1
 - Easier opening levels: First Flight, Over the Farm, River Run in the Meadow Cup valley, routed along its lines; Meadow Cup is level 4 #blocker — v0.14.0
 - Bronze unlocks the next level, unlock line and Next level button; test levels behind a switch #tech — v0.14.0
 - First-race hints, configurable per level: text tips and a forced guide line #polish — v0.14.0

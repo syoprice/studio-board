@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.16.0 (4 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.16.1 (4 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - three.js in its own file, cached between updates #tech — It is 656 KiB of the 795 KiB main file; still over YouTube's 512 KiB per-file guidance. Needs a vendor-script step in the pipeline and an iPhone/iPad check.
@@ -39,6 +39,7 @@ Working title only. Prototype v0.16.0 (4 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Smoother level carousel: no 3D drawing under the menu, transform-only card sizing #polish — v0.16.1
 - Menu part 1: level carousel, course overview drawn from level data, settings sheet, DEV build-config button (stripped from release builds) #art — v0.16.0
 - Phone preview showed block pilots after the model split; fixed, and every game's preview is now checked for missing files #tech — v0.15.1
 - Pilot model split out of the main file into models/pilot.glb (main file 1,088 to 795 KiB, 72% of budget) #tech — v0.15.0

@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.17.0 (4 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.17.1 (4 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Rework upgrades so every level helps #blocker — Autopilot: Thrust III gives nothing, Handling III is slower on Meadow Cup. Proposal: thrust raises top speed, handling steadies, percentage steps, pipeline check. Waiting for a yes.
@@ -17,6 +17,8 @@ Working title only. Prototype v0.17.0 (4 Dec 2026). Guideline: sticky (playbook 
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Gamepad support #tech — Left stick steers, right trigger / A thrusts, Start pauses; on when a pad connects. First check YouTube's and Playgama's frames allow the Gamepad API. Parked 4 Dec.
+- Smoother keyboard steering #polish — Keys snap to full steer; ease in over ~0.2 s so a tap gives a small correction.
 - Jetpack class upgrades and reward unlocks for helmets, suits and packs #tech — Packs are looks-only today; ties into reward step 3.
 - Level 2 (Over the Farm) runs about as long as level 3 #polish — 59 s vs 61 s; trim if it feels like a step back.
 - Show a flow score in the level plans tool #tech — Scratch scripts in the session scored routes (line-following %, landmarks on turns); move into the repo if more levels are planned this way.
@@ -41,6 +43,7 @@ Working title only. Prototype v0.17.0 (4 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Gentler mouse steering on computers: longer drag for full steer and a steering curve, per device type #polish — v0.17.1
 - Base settings per device type (phone, tablet, computer), editable in the build config with shipped and upgraded values; menu coins refresh after buying #tech — v0.17.0
 - Smoother level carousel: no 3D drawing under the menu, transform-only card sizing #polish — v0.16.1
 - Menu part 1: level carousel, course overview drawn from level data, settings sheet, DEV build-config button (stripped from release builds) #art — v0.16.0

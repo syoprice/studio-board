@@ -1,10 +1,9 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.15.1 (4 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.16.0 (4 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - three.js in its own file, cached between updates #tech — It is 656 KiB of the 795 KiB main file; still over YouTube's 512 KiB per-file guidance. Needs a vendor-script step in the pipeline and an iPhone/iPad check.
-- Menu system: level carousel, course overview, unlock moment, settings, test-build config button #art — Mockups on the "Jetpack menu mockups" canvas (4 Dec). Model split done, so it can be built.
 - Coin, coins-counting and upgrade sounds #audio — ElevenLabs prompts given 3 Dec.
 - Tune racer times and catch-up on all four levels by playing #polish — Medals set from autopilot times (L1 38/45/58, L2 50/59/72, L3 52/61/75, L4 62/72/86).
 - Name and look the racers #art — Bo, Sia, Goldie are placeholders.
@@ -12,6 +11,7 @@ Working title only. Prototype v0.15.1 (4 Dec 2026). Guideline: sticky (playbook 
 - Name check #blocker — "Jetpack" is a working title. Check web, app stores and UK IPO classes 9/41/42 before any public build.
 
 ## Doing
+- Menu part 2: unlock moment, results and pause in the new look, menu sounds, card art for levels 2-4, course fly-past #art — Part 1 shipped in v0.16.0.
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
@@ -39,6 +39,7 @@ Working title only. Prototype v0.15.1 (4 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Menu part 1: level carousel, course overview drawn from level data, settings sheet, DEV build-config button (stripped from release builds) #art — v0.16.0
 - Phone preview showed block pilots after the model split; fixed, and every game's preview is now checked for missing files #tech — v0.15.1
 - Pilot model split out of the main file into models/pilot.glb (main file 1,088 to 795 KiB, 72% of budget) #tech — v0.15.0
 - Pause button pushed off the screen on phones and tablets once the race HUD filled up #polish — v0.14.3

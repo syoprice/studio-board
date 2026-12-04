@@ -1,8 +1,10 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.16.1 (4 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.17.0 (4 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
+- Rework upgrades so every level helps #blocker — Autopilot: Thrust III gives nothing, Handling III is slower on Meadow Cup. Proposal: thrust raises top speed, handling steadies, percentage steps, pipeline check. Waiting for a yes.
+- Tune base settings per device type by playing #polish — Build config: fly as phone / tablet / computer, Copy settings, send to Claude for DEVICE_TUNE.
 - three.js in its own file, cached between updates #tech — It is 656 KiB of the 795 KiB main file; still over YouTube's 512 KiB per-file guidance. Needs a vendor-script step in the pipeline and an iPhone/iPad check.
 - Coin, coins-counting and upgrade sounds #audio — ElevenLabs prompts given 3 Dec.
 - Tune racer times and catch-up on all four levels by playing #polish — Medals set from autopilot times (L1 38/45/58, L2 50/59/72, L3 52/61/75, L4 62/72/86).
@@ -39,6 +41,7 @@ Working title only. Prototype v0.16.1 (4 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Base settings per device type (phone, tablet, computer), editable in the build config with shipped and upgraded values; menu coins refresh after buying #tech — v0.17.0
 - Smoother level carousel: no 3D drawing under the menu, transform-only card sizing #polish — v0.16.1
 - Menu part 1: level carousel, course overview drawn from level data, settings sheet, DEV build-config button (stripped from release builds) #art — v0.16.0
 - Phone preview showed block pilots after the model split; fixed, and every game's preview is now checked for missing files #tech — v0.15.1

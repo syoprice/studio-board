@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.18.0 (4 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.18.1 (4 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Rework upgrades so every level helps #blocker — Autopilot: Thrust III gives nothing, Handling III is slower on Meadow Cup. Proposal: thrust raises top speed, handling steadies, percentage steps, pipeline check. Waiting for a yes.
@@ -17,8 +17,7 @@ Working title only. Prototype v0.18.0 (4 Dec 2026). Guideline: sticky (playbook 
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
-- Final level card art #art — v0.18.0 cards use placeholder painted art (swap: art/cards-source/<id>.jpg, then tools/card_art.py). Confirm the image tool's commercial licence in SOURCES.md.
-- L plates on the jetpack in play on level 1? #polish — Built (PilotRig.setLPlate), not switched on; waiting for a decision.
+- Final level card art #art — v0.18.0 cards use placeholder painted art (swap: art/cards-source/<id>.jpg, then tools/card_art.py). Licence recorded (ChatGPT, OpenAI terms: user owns output).
 - Gamepad support #tech — Left stick steers, right trigger / A thrusts, Start pauses; on when a pad connects. First check YouTube's and Playgama's frames allow the Gamepad API. Parked 4 Dec.
 - Smoother keyboard steering #polish — Keys snap to full steer; ease in over ~0.2 s so a tap gives a small correction.
 - Jetpack class upgrades and reward unlocks for helmets, suits and packs #tech — Packs are looks-only today; ties into reward step 3.
@@ -45,6 +44,7 @@ Working title only. Prototype v0.18.0 (4 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Learner plates on your jetpack on level 1; card art licence recorded #polish — v0.18.1
 - Level card pictures (painted, easy to swap), store screenshots in art/screenshots #art — v0.18.0
 - Podium celebration for 3rd place or better; "Course complete!" with coins otherwise #polish — v0.17.2
 - Gentler mouse steering on computers: longer drag for full steer and a steering curve, per device type #polish — v0.17.1

@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.20.0 (5 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.20.1 (5 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Decide: Meadow pilot or classic #art — v0.19.0 trial in the build config (Meadow pilot model). Judge frame rate with four racers on phone and iPad, how it reads at racing distance, the stand-to-fly change. Keep: drop the classic shapes from the Locker for good. Drop: delete meadow.ts, the glb and the MEADOW lines (STATUS v0.19.0).
@@ -46,6 +46,7 @@ Working title only. Prototype v0.20.0 (5 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Racers missing in v0.20.0 (only name tags showed): fixed, now tested #bug — v0.20.1
 - Pit Shop gear for the Meadow pilot: Hotshot, Skipper, Bumbleboost jetpacks; Comet, Kingfisher, Firefly helmets; Locker picks, racers wear gear #art — v0.20.0
 - Meadow pilot's head no longer floats above the body near the ground #art — v0.19.6
 - Meadow pilot's head stays level (no tilt after a dive, pack no longer into the helmet) #art — v0.19.5

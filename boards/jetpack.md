@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.19.6 (5 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.20.0 (5 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Decide: Meadow pilot or classic #art — v0.19.0 trial in the build config (Meadow pilot model). Judge frame rate with four racers on phone and iPad, how it reads at racing distance, the stand-to-fly change. Keep: drop the classic shapes from the Locker for good. Drop: delete meadow.ts, the glb and the MEADOW lines (STATUS v0.19.0).
@@ -18,6 +18,7 @@ Working title only. Prototype v0.19.6 (5 Dec 2026). Guideline: sticky (playbook 
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Decide what each Pit Shop jetpack and helmet does, and how you get them #design — ChatGPT's ideas in STATUS v0.20.0 (launch boost, low-flight steering, ring-streak burst; countdown, turn and landing cues). Fold into the upgrade rework.
 - Final level card art #art — v0.18.0 cards use placeholder painted art (swap: art/cards-source/<id>.jpg, then tools/card_art.py). Licence recorded (ChatGPT, OpenAI terms: user owns output).
 - Gamepad support #tech — Left stick steers, right trigger / A thrusts, Start pauses; on when a pad connects. First check YouTube's and Playgama's frames allow the Gamepad API. Parked 4 Dec.
 - Smoother keyboard steering #polish — Keys snap to full steer; ease in over ~0.2 s so a tap gives a small correction.
@@ -45,6 +46,7 @@ Working title only. Prototype v0.19.6 (5 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Pit Shop gear for the Meadow pilot: Hotshot, Skipper, Bumbleboost jetpacks; Comet, Kingfisher, Firefly helmets; Locker picks, racers wear gear #art — v0.20.0
 - Meadow pilot's head no longer floats above the body near the ground #art — v0.19.6
 - Meadow pilot's head stays level (no tilt after a dive, pack no longer into the helmet) #art — v0.19.5
 - Meadow pilot looks ahead in a dive; head and pack kept clear #art — v0.19.4

@@ -1,8 +1,9 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.20.1 (5 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.21.0 (5 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
+- Decide: Cleddau pickups #art — v0.21.0 trial in the build config. Judge the coin at speed, where the Cloud Cache sits (auto or hand-placed per level) and its 10-coin reward. Keep or drop (delete pickups.ts, the two glbs, art/pickups and the PICKUPS lines).
 - Decide: Meadow pilot or classic #art — v0.19.0 trial in the build config (Meadow pilot model). Judge frame rate with four racers on phone and iPad, how it reads at racing distance, the stand-to-fly change. Keep: drop the classic shapes from the Locker for good. Drop: delete meadow.ts, the glb and the MEADOW lines (STATUS v0.19.0).
 - Rework upgrades so every level helps #blocker — Autopilot: Thrust III gives nothing, Handling III is slower on Meadow Cup. Proposal: thrust raises top speed, handling steadies, percentage steps, pipeline check. Waiting for a yes.
 - Tune base settings per device type by playing #polish — Build config: fly as phone / tablet / computer, Copy settings, send to Claude for DEVICE_TUNE.
@@ -46,6 +47,7 @@ Working title only. Prototype v0.20.1 (5 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Cleddau pickups trial: new coin model, Cloud Cache bonus (10 coins) on each course #art — v0.21.0
 - Racers missing in v0.20.0 (only name tags showed): fixed, now tested #bug — v0.20.1
 - Pit Shop gear for the Meadow pilot: Hotshot, Skipper, Bumbleboost jetpacks; Comet, Kingfisher, Firefly helmets; Locker picks, racers wear gear #art — v0.20.0
 - Meadow pilot's head no longer floats above the body near the ground #art — v0.19.6

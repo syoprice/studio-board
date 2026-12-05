@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.21.0 (5 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.21.1 (5 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Decide: Cleddau pickups #art — v0.21.0 trial in the build config. Judge the coin at speed, where the Cloud Cache sits (auto or hand-placed per level) and its 10-coin reward. Keep or drop (delete pickups.ts, the two glbs, art/pickups and the PICKUPS lines).
@@ -15,6 +15,7 @@ Working title only. Prototype v0.21.0 (5 Dec 2026). Guideline: sticky (playbook 
 - Name check #blocker — "Jetpack" is a working title. Check web, app stores and UK IPO classes 9/41/42 before any public build.
 
 ## Doing
+- iPad play very jerky since the trials #bug — v0.21.1 adds a frame-rate meter (build config); waiting on iPad readings with the Meadow pilot and Cleddau pickups on and off
 - Menu part 2: unlock moment, results and pause in the new look, menu sounds, card art for levels 2-4, course fly-past #art — Part 1 shipped in v0.16.0.
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 

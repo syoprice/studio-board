@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.19.0 (5 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.19.1 (5 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Decide: Meadow pilot or classic #art — v0.19.0 trial in the build config (Meadow pilot model). Judge frame rate with four racers on phone and iPad, how it reads at racing distance, the stand-to-fly change. Keep: drop the classic shapes from the Locker for good. Drop: delete meadow.ts, the glb and the MEADOW lines (STATUS v0.19.0).
@@ -45,6 +45,7 @@ Working title only. Prototype v0.19.0 (5 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Meadow pilot a size up (2.0 m standing; flames unchanged) #art — v0.19.1
 - Meadow pilot trial behind a build-config switch (recoloured per look, flames on exhaust bones, LiftOff by height) #art — v0.19.0
 - Pause screen: Restart level and Back to menu #polish — v0.18.3
 - First Flight's last rings lifted out of the ground (rings stay 3 m+ off the field) #polish — v0.18.2

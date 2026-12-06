@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.22.3 (6 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.23.0 (6 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Decide: Cleddau pickups #art — v0.21.0 trial in the build config. Judge the coin at speed, where the Cloud Cache sits (auto or hand-placed per level) and its 10-coin reward. Keep or drop (delete pickups.ts, the two glbs, art/pickups and the PICKUPS lines).
@@ -20,8 +20,9 @@ Working title only. Prototype v0.22.3 (6 Dec 2026). Guideline: sticky (playbook 
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Tune the kit perks by playing (numbers in kits.ts); decide how kits are earned (with the upgrade rework) #design
+- Sounds for the kits: coin-pull ting-ting, buzz burst, Hotshot sputter, glide whoosh (ElevenLabs) #sound
 - Camera passes through the start grandstand for a frame just after take-off on level 1 #bug
-- Decide what each Pit Shop jetpack and helmet does, and how you get them #design — ChatGPT's ideas in STATUS v0.20.0 (launch boost, low-flight steering, ring-streak burst; countdown, turn and landing cues). Fold into the upgrade rework.
 - Final level card art #art — v0.18.0 cards use placeholder painted art (swap: art/cards-source/<id>.jpg, then tools/card_art.py). Licence recorded (ChatGPT, OpenAI terms: user owns output).
 - Gamepad support #tech — Left stick steers, right trigger / A thrusts, Start pauses; on when a pad connects. First check YouTube's and Playgama's frames allow the Gamepad API. Parked 4 Dec.
 - Smoother keyboard steering #polish — Keys snap to full steer; ease in over ~0.2 s so a tap gives a small correction.
@@ -49,6 +50,7 @@ Working title only. Prototype v0.22.3 (6 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Flight kits with behaviours: Bumbleboost Buzz Burst, Kestrel Glide (button + G), Hotshot Hot Start, Magpie Coin Pull; Flight kit row in the Locker #design — v0.23.0
 - Cloud Cache restyled: glass rainbow cube, glow and sparkles around the spinning coin #art — v0.22.3
 - Cloud Cache coin spins (model's own animation) #art — v0.22.2
 - Finish screen: Upgrades, Locker, Menu as icon tiles instead of text links #menu — v0.22.1

@@ -1,11 +1,11 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.23.2 (6 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.24.0 (6 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
+- Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
+- Painted garage backdrop for the Pit Shop (ChatGPT, 4:3, no characters) #art — drawn in code until then; set GARAGE_ART in showroom.ts
 - Decide: Cleddau pickups #art — v0.21.0 trial in the build config. Judge the coin at speed, where the Cloud Cache sits (auto or hand-placed per level) and its 10-coin reward. Keep or drop (delete pickups.ts, the two glbs, art/pickups and the PICKUPS lines).
-- Decide: Meadow pilot or classic #art — v0.19.0 trial in the build config (Meadow pilot model). Judge frame rate with four racers on phone and iPad, how it reads at racing distance, the stand-to-fly change. Keep: drop the classic shapes from the Locker for good. Drop: delete meadow.ts, the glb and the MEADOW lines (STATUS v0.19.0).
-- Rework upgrades so every level helps #blocker — Autopilot: Thrust III gives nothing, Handling III is slower on Meadow Cup. Proposal: thrust raises top speed, handling steadies, percentage steps, pipeline check. Waiting for a yes.
 - Tune base settings per device type by playing #polish — Build config: fly as phone / tablet / computer, Copy settings, send to Claude for DEVICE_TUNE.
 - three.js in its own file, cached between updates #tech — It is 656 KiB of the 795 KiB main file; still over YouTube's 512 KiB per-file guidance. Needs a vendor-script step in the pipeline and an iPhone/iPad check.
 - Coin, coins-counting and upgrade sounds #audio — ElevenLabs prompts given 3 Dec.
@@ -20,7 +20,6 @@ Working title only. Prototype v0.23.2 (6 Dec 2026). Guideline: sticky (playbook 
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
-- Tune the kit perks by playing (numbers in kits.ts); decide how kits are earned (with the upgrade rework) #design
 - Sounds for the kits: coin-pull ting-ting, buzz burst, Hotshot sputter, glide whoosh (ElevenLabs) #sound
 - Camera passes through the start grandstand for a frame just after take-off on level 1 #bug
 - Final level card art #art — v0.18.0 cards use placeholder painted art (swap: art/cards-source/<id>.jpg, then tools/card_art.py). Licence recorded (ChatGPT, OpenAI terms: user owns output).
@@ -50,6 +49,9 @@ Working title only. Prototype v0.23.2 (6 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Pit Shop: Packs, Helmets, Tuning, Paint; showroom turntable; tiles drawn from the models; Buy / Equip / Upgrade #menu — v0.24.0
+- Upgrades reworked (Thrust, Lean, Turn speed at 80/180/350) with a check that every step is faster; packs and helmets priced #design — v0.24.0
+- Meadow pilot is the default; classic kept as a test-build fallback #art — v0.24.0
 - Glide as a glider: flat body, forward dives faster, back flares; 11 Glide sliders in the build config #design — v0.23.2
 - Glide is a toggle: tap on, stays on until tapped again or the jet fires #design — v0.23.1
 - Flight kits with behaviours: Bumbleboost Buzz Burst, Kestrel Glide (button + G), Hotshot Hot Start, Magpie Coin Pull; Flight kit row in the Locker #design — v0.23.0

@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.24.0 (6 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.25.0 (6 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -15,11 +15,15 @@ Working title only. Prototype v0.24.0 (6 Dec 2026). Guideline: sticky (playbook 
 - Name check #blocker — "Jetpack" is a working title. Check web, app stores and UK IPO classes 9/41/42 before any public build.
 
 ## Doing
+- Mountain world (levels 5-8): design the four courses and the world, explore build to look round #design — v0.25.0 explore build (DEV → Explore the mountain); design doc "Snowcap Mountain: world design". Waiting on the developer's look round and answers (name, unlock rule, route choices).
 - iPad play very jerky with the Meadow pilot on #bug — v0.21.2 makes the Meadow pilot much lighter (bone maths, shared skeleton, shared geometry); waiting on an iPad check
 - Menu part 2: unlock moment, results and pause in the new look, menu sounds, card art for levels 2-4, course fly-past #art — Part 1 shipped in v0.16.0.
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Mountain world: build the four courses (rings, medals, racers) once the design is agreed #design — Needs: finish pads on raised ground (the finish check wants ground 0), a world chapter in the menu.
+- Mountain world: make the ski jump, gondola cabins, mine cart and crystals solid #tech — Looks only in the explore build.
+- Mountain world: check frame rate on iPad (45k-triangle ground, ~1,300 pines) #tech
 - Sounds for the kits: coin-pull ting-ting, buzz burst, Hotshot sputter, glide whoosh (ElevenLabs) #sound
 - Camera passes through the start grandstand for a frame just after take-off on level 1 #bug
 - Final level card art #art — v0.18.0 cards use placeholder painted art (swap: art/cards-source/<id>.jpg, then tools/card_art.py). Licence recorded (ChatGPT, OpenAI terms: user owns output).
@@ -49,6 +53,7 @@ Working title only. Prototype v0.24.0 (6 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Mountain world explore build: Snowcap Mountain with village, lake, gondola, gorge, waterfall, rope bridge, ski run and jump, Frosty Bowl, Lantern Tunnel and Crystal Cavern; jump-to places; four proposed routes; kept apart #design — v0.25.0
 - Pit Shop: Packs, Helmets, Tuning, Paint; showroom turntable; tiles drawn from the models; Buy / Equip / Upgrade #menu — v0.24.0
 - Upgrades reworked (Thrust, Lean, Turn speed at 80/180/350) with a check that every step is faster; packs and helmets priced #design — v0.24.0
 - Meadow pilot is the default; classic kept as a test-build fallback #art — v0.24.0

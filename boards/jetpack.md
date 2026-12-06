@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.21.3 (6 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.22.0 (6 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Decide: Cleddau pickups #art — v0.21.0 trial in the build config. Judge the coin at speed, where the Cloud Cache sits (auto or hand-placed per level) and its 10-coin reward. Keep or drop (delete pickups.ts, the two glbs, art/pickups and the PICKUPS lines).
@@ -49,6 +49,7 @@ Working title only. Prototype v0.21.3 (6 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Finish screen restyled after the celebration designs: pilots on the pad, place pill, ticket card, Fly <next level> #menu — v0.22.0
 - Star boxes taken out of the races #design — v0.21.3
 - Cleddau pickups trial: new coin model, Cloud Cache bonus (10 coins) on each course #art — v0.21.0
 - Racers missing in v0.20.0 (only name tags showed): fixed, now tested #bug — v0.20.1

@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.23.0 (6 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.23.1 (6 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Decide: Cleddau pickups #art — v0.21.0 trial in the build config. Judge the coin at speed, where the Cloud Cache sits (auto or hand-placed per level) and its 10-coin reward. Keep or drop (delete pickups.ts, the two glbs, art/pickups and the PICKUPS lines).
@@ -50,6 +50,7 @@ Working title only. Prototype v0.23.0 (6 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Glide is a toggle: tap on, stays on until tapped again or the jet fires #design — v0.23.1
 - Flight kits with behaviours: Bumbleboost Buzz Burst, Kestrel Glide (button + G), Hotshot Hot Start, Magpie Coin Pull; Flight kit row in the Locker #design — v0.23.0
 - Cloud Cache restyled: glass rainbow cube, glow and sparkles around the spinning coin #art — v0.22.3
 - Cloud Cache coin spins (model's own animation) #art — v0.22.2

@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.25.3 (7 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.25.4 (7 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -53,6 +53,7 @@ Working title only. Prototype v0.25.3 (7 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Mountain polish: stream and lip at the top of the falls, tunnel arch stones laid round the real curve #art — v0.25.4
 - Mountain: snowfield from the summit down to the hut and ski run, so the piste isn't a lone white strip #art — v0.25.3
 - Mountain: camera kept inside the tunnel and cavern; see-through slivers by the north mouth closed #bug — v0.25.2
 - Mountain routes 5 and 7 climb in a steady spiral to the summit; summit ends drawn on the summit, not in the tunnel #design — v0.25.1

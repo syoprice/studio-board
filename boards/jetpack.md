@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.26.0 (7 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.26.1 (7 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -53,6 +53,7 @@ Working title only. Prototype v0.26.0 (7 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Buzz flies for you: full forward lean and height held for the burst, stick nudges height and steers #kits — v0.26.1
 - Bumbleboost: clean rings light the honey glows, Buzz button spends them when you choose; one kit button, moved clear of the thrust pad on phones and tablets #kits — v0.26.0
 - Mountain polish: stream and lip at the top of the falls, tunnel arch stones laid round the real curve #art — v0.25.4
 - Mountain: snowfield from the summit down to the hut and ski run, so the piste isn't a lone white strip #art — v0.25.3

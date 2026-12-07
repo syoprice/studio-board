@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.27.6 (7 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.27.7 (7 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -53,6 +53,7 @@ Working title only. Prototype v0.27.6 (7 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- One Pit Shop button on the menu and results screen (was Upgrades + Locker) #ui — v0.27.7
 - Pit Shop: race HUD no longer shows behind it; Paint tab polished (panels, round swatches, Surprise me) #ui — v0.27.6
 - Pit Shop on desktop: big pack and helmet tiles in a grid, bigger type and buttons #ui — v0.27.5
 - Test builds: numbered rings and boost gates ("L5 · R7") for feedback #tools — v0.27.4

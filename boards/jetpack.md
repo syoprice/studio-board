@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.26.4 (7 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.27.0 (7 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -15,13 +15,13 @@ Working title only. Prototype v0.26.4 (7 Dec 2026). Guideline: sticky (playbook 
 - Name check #blocker — "Jetpack" is a working title. Check web, app stores and UK IPO classes 9/41/42 before any public build.
 
 ## Doing
-- Mountain world (levels 5-8): design the four courses and the world, explore build to look round #design — v0.25.0 explore build (DEV → Explore the mountain), v0.25.1 steadier climbs on routes 5 and 7; design doc "Snowcap Mountain: world design". Waiting on the developer's look round and answers (name, unlock rule, routes, tunnel twice or once).
 - iPad play very jerky with the Meadow pilot on #bug — v0.21.2 makes the Meadow pilot much lighter (bone maths, shared skeleton, shared geometry); waiting on an iPad check
 - Menu part 2: unlock moment, results and pause in the new look, menu sounds, card art for levels 2-4, course fly-past #art — Part 1 shipped in v0.16.0.
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
-- Mountain world: build the four courses (rings, medals, racers) once the design is agreed #design — Needs: finish pads on raised ground (the finish check wants ground 0), a world chapter in the menu.
+- Mountain levels: tune by playing; 7 and 8 run long (silver 106 s, 100 s) #design
+- Mountain levels: painted card art (screenshots for now) #art
 - Mountain world: make the ski jump, gondola cabins, mine cart and crystals solid #tech — Looks only in the explore build.
 - Mountain world: check frame rate on iPad (45k-triangle ground, ~1,300 pines) #tech
 - Sounds for the kits: coin-pull ting-ting, buzz burst, Hotshot sputter, glide whoosh (ElevenLabs) #sound
@@ -53,6 +53,7 @@ Working title only. Prototype v0.26.4 (7 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Snowcap Mountain levels 5 to 8 (Gondola Climb, Waterfall Drop, Through the Mountain, Grand Descent): rings, coins, racers, medals, cards; opens after Meadow Cup bronze #design — v0.27.0
 - Coin trails sit on the flying line on every level (they swooped away from it on levels 2 to 4, so Magpie seemed weaker there) #design — v0.26.4
 - Buzz lasts 3 s (tuned down from 4 s) #kits — v0.26.3
 - Buzz lasts 4 s (was 1.2 s) #kits — v0.26.2

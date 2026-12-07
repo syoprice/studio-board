@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.27.3 (7 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.27.4 (7 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -20,6 +20,7 @@ Working title only. Prototype v0.27.3 (7 Dec 2026). Guideline: sticky (playbook 
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Crash tracking: flight recorder in test builds (level, time, place, fps, memory, errors), reported on the next load; check for memory build-up on the mountain. Gondola Climb dropped back to the menu halfway up #bug
 - Mountain levels: tune by playing; 7 and 8 run long (silver 95 s, 100 s) #design
 - Mountain world: make the ski jump, gondola cabins, mine cart and crystals solid #tech — Looks only in the explore build.
 - Mountain world: check frame rate on iPad (45k-triangle ground, ~1,300 pines) #tech
@@ -52,6 +53,7 @@ Working title only. Prototype v0.27.3 (7 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Test builds: numbered rings and boost gates ("L5 · R7") for feedback #tools — v0.27.4
 - Ski jump: tall curved inrun, raised take-off, steep landing hill with distance lines and judges' tower; level 8's boost gate at the lip #art — v0.27.3
 - Painted card pictures for levels 5 to 8 (ChatGPT, from Claude's prompts) #art — v0.27.2
 - Mountain rings: never in a surface (raised, then smaller), facing the way you arrive (max 30°, tilt max 20°), no posts; trees kept off the routes #design — v0.27.1

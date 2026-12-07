@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.27.0 (7 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.27.1 (7 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -20,7 +20,7 @@ Working title only. Prototype v0.27.0 (7 Dec 2026). Guideline: sticky (playbook 
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
-- Mountain levels: tune by playing; 7 and 8 run long (silver 106 s, 100 s) #design
+- Mountain levels: tune by playing; 7 and 8 run long (silver 95 s, 100 s) #design
 - Mountain levels: painted card art (screenshots for now) #art
 - Mountain world: make the ski jump, gondola cabins, mine cart and crystals solid #tech — Looks only in the explore build.
 - Mountain world: check frame rate on iPad (45k-triangle ground, ~1,300 pines) #tech
@@ -53,6 +53,7 @@ Working title only. Prototype v0.27.0 (7 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Mountain rings: never in a surface (raised, then smaller), facing the way you arrive (max 30°, tilt max 20°), no posts; trees kept off the routes #design — v0.27.1
 - Snowcap Mountain levels 5 to 8 (Gondola Climb, Waterfall Drop, Through the Mountain, Grand Descent): rings, coins, racers, medals, cards; opens after Meadow Cup bronze #design — v0.27.0
 - Coin trails sit on the flying line on every level (they swooped away from it on levels 2 to 4, so Magpie seemed weaker there) #design — v0.26.4
 - Buzz lasts 3 s (tuned down from 4 s) #kits — v0.26.3

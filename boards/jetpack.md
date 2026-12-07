@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.27.2 (7 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.27.3 (7 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -52,6 +52,7 @@ Working title only. Prototype v0.27.2 (7 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Ski jump: tall curved inrun, raised take-off, steep landing hill with distance lines and judges' tower; level 8's boost gate at the lip #art — v0.27.3
 - Painted card pictures for levels 5 to 8 (ChatGPT, from Claude's prompts) #art — v0.27.2
 - Mountain rings: never in a surface (raised, then smaller), facing the way you arrive (max 30°, tilt max 20°), no posts; trees kept off the routes #design — v0.27.1
 - Snowcap Mountain levels 5 to 8 (Gondola Climb, Waterfall Drop, Through the Mountain, Grand Descent): rings, coins, racers, medals, cards; opens after Meadow Cup bronze #design — v0.27.0

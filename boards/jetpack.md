@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.28.8 (8 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.28.9 (8 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -20,6 +20,7 @@ Working title only. Prototype v0.28.8 (8 Dec 2026). Guideline: sticky (playbook 
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Economy check: ~2.5x coins per race since v0.28.9; rebalance prices or coin value if progress feels too fast #economy
 - Cable-car round: land on a moving cabin and ride it (cabins are solid already; needs carrying + a roof pad) #levels
 - Try a softer dive camera for every pack (steep dives) #camera
 - Retire the classic pilot (models/pilot.glb, its build-config switch, its looks) now the Meadow pilot is the default #cleanup
@@ -58,6 +59,7 @@ Working title only. Prototype v0.28.8 (8 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Flow: coin trails along the whole flying line on every level; reward box on the line #levels — v0.28.9
 - Solid ski jump (inrun, start hut, judges' tower) and gondola (stations, moving cabins) #mountain — v0.28.8
 - Kestrel dive camera: looks down along a gliding dive, eases back; tunable in Base, DEV switch #kits — v0.28.7
 - Base moved into the DEV build config; menu dock final: Pit Shop, Controls, Settings #ui — v0.28.6

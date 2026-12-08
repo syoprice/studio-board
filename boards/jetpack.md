@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.28.4 (8 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.28.5 (8 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -56,6 +56,7 @@ Working title only. Prototype v0.28.4 (8 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- iPad/iPhone layouts: menu scales up on iPad, iPhone top bar tidied, Buzz/Glide button clear above THRUST #ui — v0.28.5
 - Smooth motion at speed: pilot and racers drawn between sim steps (judder at hard thrust/climbs) #perf — v0.28.4
 - Two thumbs by default; the one/two thumbs choice shows on every touch device (iPad with trackpad too) #controls — v0.28.3
 - One-file build works outside the Claude preview (pictures and Meadow pilots load from disk / strict viewers) #bug — v0.28.2

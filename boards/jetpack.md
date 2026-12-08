@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.28.0 (8 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.28.1 (8 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -20,6 +20,7 @@ Working title only. Prototype v0.28.0 (8 Dec 2026). Guideline: sticky (playbook 
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Painted menu backgrounds (Meadow Valley, Snowcap Mountain) from ChatGPT art, to replace the drawn scenery #art
 - Tune each pack on the Base screen per device, then send "Copy as shipped defaults" to bake into PACK_TUNE #tuning
 - Crash tracking: flight recorder in test builds (level, time, place, fps, memory, errors), reported on the next load; check for memory build-up on the mountain. Gondola Climb dropped back to the menu halfway up #bug
 - Mountain levels: tune by playing; 7 and 8 run long (silver 95 s, 100 s) #design
@@ -54,6 +55,7 @@ Working title only. Prototype v0.28.0 (8 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Menu restyled after the mockups: Jetpack Jamboree logo, painted-style scenery per world, bigger cards, medal icons, Fly! starts the race, one dock bar #ui — v0.28.1
 - Base screen (test builds only): per-pack base settings for Desktop / iPad / iPhone, upgrades worked out, named profiles kept across versions, copy as shipped defaults #tools — v0.28.0
 - Menu: Jetpack Jamboree title (working), world pill, Meadow/Snowcap backdrops with snow, New world! ribbon on level 5 #ui — v0.27.9
 - Menu Controls and Settings buttons fixed (were dead in v0.27.7); Controls has its own panel: keys on desktop, one/two thumbs on touch #ui #bug — v0.27.8

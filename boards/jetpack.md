@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.31.2 (9 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.32.0 (9 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -20,6 +20,7 @@ Working title only. Prototype v0.31.2 (9 Dec 2026). Guideline: sticky (playbook 
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Meadow course maps: restyle the drawn map towards the "First Flight" picture (soft shading, trees with trunks, mown stripes, white route, coin groups, START arch, stone bridge) #menu
 - Confirm sound on iPhone and iPad (silent switch on and off; Claude app and Safari). If still silent, read the DEV "Test sound" line #bug
 - Listen to the race sounds on phone, iPad and desktop; adjust the mix levels (coins quietest; wind) #audio
 - After pack tuning: set each level's medal times against the tuned starter pack on Normal (Easy/Hard follow) #difficulty
@@ -61,6 +62,7 @@ Working title only. Prototype v0.31.2 (9 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Course overview for the mountain world: photo of the real 3D course with route and ring pins (piste-map style) #menu — v0.32.0
 - No sound on phones/tablets: silent hold track keeps sound on through the iOS silent switch (shared, opt-in) #bug — v0.31.2
 - Sound licence: race sounds recorded on the ElevenLabs Starter (paid) plan; future sounds stay on Starter #admin — v0.31.1
 - Race sounds: ring, coin runs and reward-box run, boost gate, bump, crash, soft landing, finish fanfare, wind rising with speed #audio — v0.31.0

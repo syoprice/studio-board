@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.29.1 (9 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.29.2 (9 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -20,6 +20,7 @@ Working title only. Prototype v0.29.1 (9 Dec 2026). Guideline: sticky (playbook 
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Bake the developer's Base tuning into the shipped defaults (waiting on "Copy as shipped defaults" text) #tuning
 - After pack tuning: set each level's medal times against the tuned starter pack on Normal (Easy/Hard follow) #difficulty
 - Economy check: ~2.5x coins per race since v0.28.9; rebalance prices or coin value if progress feels too fast #economy
 - Cable-car round: land on a moving cabin and ride it (cabins are solid already; needs carrying + a roof pad) #levels
@@ -60,6 +61,7 @@ Working title only. Prototype v0.29.1 (9 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Cleddau coins and Cloud Cache on by default (were a DEV trial) #pickups — v0.29.2
 - Ground touches (+2 s) count in the race; finish screen builds the result up (time chips, penalties, medal stamp, coin tally, tap to skip) #ui — v0.29.1
 - Difficulty sets the racers' pace (Easy slower + more catch-up, Hard faster + little); medals count the same; tunable in Base #difficulty — v0.29.0
 - Flow: coin trails along the whole flying line on every level; reward box on the line #levels — v0.28.9

@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.29.3 (9 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.30.0 (9 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -24,7 +24,6 @@ Working title only. Prototype v0.29.3 (9 Dec 2026). Guideline: sticky (playbook 
 - Economy check: ~2.5x coins per race since v0.28.9; rebalance prices or coin value if progress feels too fast #economy
 - Cable-car round: land on a moving cabin and ride it (cabins are solid already; needs carrying + a roof pad) #levels
 - Try a softer dive camera for every pack (steep dives) #camera
-- Retire the classic pilot (models/pilot.glb, its build-config switch, its looks) now the Meadow pilot is the default #cleanup
 - Painted menu backgrounds (Meadow Valley, Snowcap Mountain) from ChatGPT art, to replace the drawn scenery #art
 - Tune each pack on the Base screen per device, then send "Copy as shipped defaults" to bake into PACK_TUNE #tuning
 - Crash tracking: flight recorder in test builds (level, time, place, fps, memory, errors), reported on the next load; check for memory build-up on the mountain. Gondola Climb dropped back to the menu halfway up #bug
@@ -60,6 +59,7 @@ Working title only. Prototype v0.29.3 (9 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Tidy-up: classic pilot, pickups switch, duplicate DEV tuning, star boxes and test levels removed; fly-as and guidance markers moved into Base #cleanup — v0.30.0
 - Developer's tuning shipped (iPad camera 6.5 m, Kestrel dive); touch-screen computers with a mouse get computer steering #tuning — v0.29.3
 - Cleddau coins and Cloud Cache on by default (were a DEV trial) #pickups — v0.29.2
 - Ground touches (+2 s) count in the race; finish screen builds the result up (time chips, penalties, medal stamp, coin tally, tap to skip) #ui — v0.29.1

@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.29.0 (8 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.29.1 (9 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -60,6 +60,7 @@ Working title only. Prototype v0.29.0 (8 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Ground touches (+2 s) count in the race; finish screen builds the result up (time chips, penalties, medal stamp, coin tally, tap to skip) #ui — v0.29.1
 - Difficulty sets the racers' pace (Easy slower + more catch-up, Hard faster + little); medals count the same; tunable in Base #difficulty — v0.29.0
 - Flow: coin trails along the whole flying line on every level; reward box on the line #levels — v0.28.9
 - Solid ski jump (inrun, start hut, judges' tower) and gondola (stations, moving cabins) #mountain — v0.28.8

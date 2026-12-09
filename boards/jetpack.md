@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.30.0 (9 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.31.0 (9 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -8,7 +8,7 @@ Working title only. Prototype v0.30.0 (9 Dec 2026). Guideline: sticky (playbook 
 - Decide: Cleddau pickups #art — v0.21.0 trial in the build config. Judge the coin at speed, where the Cloud Cache sits (auto or hand-placed per level) and its 10-coin reward. Keep or drop (delete pickups.ts, the two glbs, art/pickups and the PICKUPS lines).
 - Tune base settings per device type by playing #polish — Build config: fly as phone / tablet / computer, Copy settings, send to Claude for DEVICE_TUNE.
 - three.js in its own file, cached between updates #tech — It is 656 KiB of the 795 KiB main file; still over YouTube's 512 KiB per-file guidance. Needs a vendor-script step in the pipeline and an iPhone/iPad check.
-- Coin, coins-counting and upgrade sounds #audio — ElevenLabs prompts given 3 Dec.
+- Coin-counting and upgrade sounds (finish tally, Pit Shop) #audio — the race coin sound is in (v0.31.0)
 - Tune racer times and catch-up on all four levels by playing #polish — Medals set from autopilot times (L1 38/45/58, L2 50/59/72, L3 52/61/75, L4 62/72/86).
 - Name and look the racers #art — Bo, Sia, Goldie are placeholders.
 - Background music #blocker — Playgama 3.3.1: the game needs background music as well as sound effects. A Suno track, streamed like Clean Sweep's.
@@ -20,6 +20,8 @@ Working title only. Prototype v0.30.0 (9 Dec 2026). Guideline: sticky (playbook 
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Listen to the race sounds on phone, iPad and desktop; adjust the mix levels (coins quietest; wind) #audio
+- Confirm the ElevenLabs plan on 9 Dec 2026 (paid plan needed for commercial use) and fill it in sfx-source/LICENCE.md #admin
 - After pack tuning: set each level's medal times against the tuned starter pack on Normal (Easy/Hard follow) #difficulty
 - Economy check: ~2.5x coins per race since v0.28.9; rebalance prices or coin value if progress feels too fast #economy
 - Cable-car round: land on a moving cabin and ride it (cabins are solid already; needs carrying + a roof pad) #levels
@@ -59,6 +61,7 @@ Working title only. Prototype v0.30.0 (9 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Race sounds: ring, coin runs and reward-box run, boost gate, bump, crash, soft landing, finish fanfare, wind rising with speed #audio — v0.31.0
 - Tidy-up: classic pilot, pickups switch, duplicate DEV tuning, star boxes and test levels removed; fly-as and guidance markers moved into Base #cleanup — v0.30.0
 - Developer's tuning shipped (iPad camera 6.5 m, Kestrel dive); touch-screen computers with a mouse get computer steering #tuning — v0.29.3
 - Cleddau coins and Cloud Cache on by default (were a DEV trial) #pickups — v0.29.2

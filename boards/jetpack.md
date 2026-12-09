@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.33.1 (9 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.33.2 (9 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -61,6 +61,7 @@ Working title only. Prototype v0.33.1 (9 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Photo maps: no 3D rings or gate markers under the pins #menu — v0.33.2
 - Crowded map pins (Level 7 junction) become callouts with a pointer to their ring #menu — v0.33.1
 - Meadow course maps restyled: mown fields, shaded trees, white route, coin groups, START arch with pilot, stone bridge, crowd stand #menu — v0.33.0
 - Course overview for the mountain world: photo of the real 3D course with route and ring pins (piste-map style) #menu — v0.32.0

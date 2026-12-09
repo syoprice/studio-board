@@ -1,13 +1,13 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.34.0 (9 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.35.0 (9 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
 - Painted garage backdrop for the Pit Shop (ChatGPT, 4:3, no characters) #art — drawn in code until then; set GARAGE_ART in showroom.ts
 - Decide: Cleddau pickups #art — v0.21.0 trial in the build config. Judge the coin at speed, where the Cloud Cache sits (auto or hand-placed per level) and its 10-coin reward. Keep or drop (delete pickups.ts, the two glbs, art/pickups and the PICKUPS lines).
 - Tune base settings per device type by playing #polish — Build config: fly as phone / tablet / computer, Copy settings, send to Claude for DEVICE_TUNE.
-- three.js in its own file, cached between updates #tech — Now due: the main file is 1110 KiB, 1% over its budget (v0.34.0). It is 656 KiB of the 795 KiB main file; still over YouTube's 512 KiB per-file guidance. Needs a vendor-script step in the pipeline and an iPhone/iPad check.
+- three.js in its own file, cached between updates #tech — Now due: the main file is 1133 KiB, 3% over its budget (v0.35.0). It is 656 KiB of the 795 KiB main file; still over YouTube's 512 KiB per-file guidance. Needs a vendor-script step in the pipeline and an iPhone/iPad check.
 - Coin-counting and upgrade sounds (finish tally, Pit Shop) #audio — the race coin sound is in (v0.31.0)
 - Tune racer times and catch-up on all four levels by playing #polish — Medals set from autopilot times (L1 38/45/58, L2 50/59/72, L3 52/61/75, L4 62/72/86).
 - Name and look the racers #art — Bo, Sia, Goldie are placeholders.
@@ -20,6 +20,8 @@ Working title only. Prototype v0.34.0 (9 Dec 2026). Guideline: sticky (playbook 
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Sky Islands levels 13-16 from the four proposed routes; airship pad as a moving finish (Airship Chase) #world
+- Wind river sound and a little HUD cue when you're in one #audio
 - Volcano Islands levels 9-12 from the four proposed routes (rings, medal times, coin trails, racers), after flying the world #world
 - Volcano mechanics: lava as a hazard, steam vents that lift you, falling rocks / the eruption, the ship as a moving landing pad #world
 - World 3 in the menu: theme, card art, world-change moment at level 9 #menu
@@ -64,6 +66,7 @@ Working title only. Prototype v0.34.0 (9 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- World 4, Sky Islands, explore-only: floating islands you fly under, wind rivers, airships that carry you, cloud deck, Beacon Spire; four proposed routes #world — v0.35.0
 - World 3, Volcano Islands, explore-only: archipelago, jungle cave behind the falls, lava tube, steam vents, lava run, ship; four proposed routes; generic world code (Terrain) #world — v0.34.0
 - Level maps written into the playbook (5.3): built from the level data so changes always show; fence and bunting drawn; guard check for new props #menu #process — v0.33.3
 - Photo maps: no 3D rings or gate markers under the pins #menu — v0.33.2

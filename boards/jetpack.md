@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.31.1 (9 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.31.2 (9 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -20,6 +20,7 @@ Working title only. Prototype v0.31.1 (9 Dec 2026). Guideline: sticky (playbook 
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Confirm sound on iPhone and iPad (silent switch on and off; Claude app and Safari). If still silent, read the DEV "Test sound" line #bug
 - Listen to the race sounds on phone, iPad and desktop; adjust the mix levels (coins quietest; wind) #audio
 - After pack tuning: set each level's medal times against the tuned starter pack on Normal (Easy/Hard follow) #difficulty
 - Economy check: ~2.5x coins per race since v0.28.9; rebalance prices or coin value if progress feels too fast #economy
@@ -60,6 +61,7 @@ Working title only. Prototype v0.31.1 (9 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- No sound on phones/tablets: silent hold track keeps sound on through the iOS silent switch (shared, opt-in) #bug — v0.31.2
 - Sound licence: race sounds recorded on the ElevenLabs Starter (paid) plan; future sounds stay on Starter #admin — v0.31.1
 - Race sounds: ring, coin runs and reward-box run, boost gate, bump, crash, soft landing, finish fanfare, wind rising with speed #audio — v0.31.0
 - Tidy-up: classic pilot, pickups switch, duplicate DEV tuning, star boxes and test levels removed; fly-as and guidance markers moved into Base #cleanup — v0.30.0

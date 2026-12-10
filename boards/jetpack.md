@@ -1,13 +1,13 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.37.2 (10 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.37.3 (10 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
 - Painted garage backdrop for the Pit Shop (ChatGPT, 4:3, no characters) #art — drawn in code until then; set GARAGE_ART in showroom.ts
 - Decide: Cleddau pickups #art — v0.21.0 trial in the build config. Judge the coin at speed, where the Cloud Cache sits (auto or hand-placed per level) and its 10-coin reward. Keep or drop (delete pickups.ts, the two glbs, art/pickups and the PICKUPS lines).
 - Tune base settings per device type by playing #polish — Build config: fly as phone / tablet / computer, Copy settings, send to Claude for DEVICE_TUNE.
-- three.js in its own file, cached between updates #tech — Now due: the main file is 1133 KiB, 3% over its budget (v0.35.0). It is 656 KiB of the 795 KiB main file; still over YouTube's 512 KiB per-file guidance. Needs a vendor-script step in the pipeline and an iPhone/iPad check.
+- three.js in its own file #tech — reviewed 10 Dec (v0.37.3): brings the main file near YouTube's 512 KiB guidance (three.js alone is 674 KiB, still over) but won't speed up the start, and new versions are new packages so caching between updates probably doesn't apply. A separate script once failed in a sandboxed iframe on iPhone: try it on the YouTube test suite before relying on it. Do it before the YouTube submission if the file-size warning matters.
 - Coin-counting and upgrade sounds (finish tally, Pit Shop) #audio — the race coin sound is in (v0.31.0)
 - Tune racer times and catch-up on all four levels by playing #polish — Medals set from autopilot times (L1 38/45/58, L2 50/59/72, L3 52/61/75, L4 62/72/86).
 - Name and look the racers #art — Bo, Sia, Goldie are placeholders.
@@ -20,6 +20,7 @@ Working title only. Prototype v0.37.2 (10 Dec 2026). Guideline: sticky (playbook
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Load each world's drawing code only when needed #tech #perf — ~62 KiB today (10-20 ms on iPad): worth it once the worlds grow
 - Fly Hotshot on phone and desktop; tune Ring Boost in Base (kick, push, cap) and its Pit Shop price against the other packs #kits
 - Sky Islands levels 13-16 from the four proposed routes; airship pad as a moving finish (Airship Chase) #world
 - Wind river sound and a little HUD cue when you're in one #audio
@@ -67,6 +68,7 @@ Working title only. Prototype v0.37.2 (10 Dec 2026). Guideline: sticky (playbook
 - Live multiplayer races #later
 
 ## Done
+- Card pictures load as needed (middle card first, the rest one by one); speed review of the build: sounds already load on the first tap #perf — v0.37.3
 - Smoother start: loading screen that fades into the menu, a third less start-up work, logo as shapes (Safari cut the last E), menu fits any screen height (iPad in the Claude viewer) #ui #perf — v0.37.2
 - Painted card pictures for levels 9-12 (ChatGPT, from Claude's prompts) #art — v0.37.1
 - Volcano Islands levels 9-12 (Island Hopping, The Jungle Run, Volcano Climb, Lava Tube Escape): rings, boost gates, medals, coin trails, racers; land on the rescue ship; World 3 pill, backdrop and photo maps; card screenshots #world — v0.37.0

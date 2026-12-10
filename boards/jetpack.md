@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.37.3 (10 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.37.4 (10 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -68,6 +68,7 @@ Working title only. Prototype v0.37.3 (10 Dec 2026). Guideline: sticky (playbook
 - Live multiplayer races #later
 
 ## Done
+- Managed loading: each level gets a loading screen and the countdown waits for it (no beeps over the menu); start-up bar shows progress and the menu appears with every picture ready; the Claude preview shows its loading screen at once #perf #ui — v0.37.4
 - Card pictures load as needed (middle card first, the rest one by one); speed review of the build: sounds already load on the first tap #perf — v0.37.3
 - Smoother start: loading screen that fades into the menu, a third less start-up work, logo as shapes (Safari cut the last E), menu fits any screen height (iPad in the Claude viewer) #ui #perf — v0.37.2
 - Painted card pictures for levels 9-12 (ChatGPT, from Claude's prompts) #art — v0.37.1

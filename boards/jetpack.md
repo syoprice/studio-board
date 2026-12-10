@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.37.1 (10 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.37.2 (10 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -67,6 +67,7 @@ Working title only. Prototype v0.37.1 (10 Dec 2026). Guideline: sticky (playbook
 - Live multiplayer races #later
 
 ## Done
+- Smoother start: loading screen that fades into the menu, a third less start-up work, logo as shapes (Safari cut the last E), menu fits any screen height (iPad in the Claude viewer) #ui #perf — v0.37.2
 - Painted card pictures for levels 9-12 (ChatGPT, from Claude's prompts) #art — v0.37.1
 - Volcano Islands levels 9-12 (Island Hopping, The Jungle Run, Volcano Climb, Lava Tube Escape): rings, boost gates, medals, coin trails, racers; land on the rescue ship; World 3 pill, backdrop and photo maps; card screenshots #world — v0.37.0
 - Fix: gap under the floor at the lava tube's crater mouth (could see the world through it); every tunnel mouth now has a sill #world #bug — v0.36.2

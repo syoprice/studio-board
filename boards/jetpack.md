@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.36.1 (10 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.36.2 (10 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -67,6 +67,7 @@ Working title only. Prototype v0.36.1 (10 Dec 2026). Guideline: sticky (playbook
 - Live multiplayer races #later
 
 ## Done
+- Fix: gap under the floor at the lava tube's crater mouth (could see the world through it); every tunnel mouth now has a sill #world #bug — v0.36.2
 - Volcano Islands polished (developer's files): harbour market, ferns and flowers, lava cracks, shore foam, wildlife; 32% fewer triangles; market solid; Hotshot flames checked #world — v0.36.1
 - Hotshot reworked: Ring Boost (slingshot to the next ring), launch off the pad, double gate boosts, speed cap; 4-16% faster #kits — v0.36.0
 - Menu room on desktop: layout sized by window height for laptops and desktop windows #menu — v0.35.2

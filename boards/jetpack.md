@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.35.0 (9 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.35.1 (10 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -66,6 +66,7 @@ Working title only. Prototype v0.35.0 (9 Dec 2026). Guideline: sticky (playbook 
 - Live multiplayer races #later
 
 ## Done
+- Menu tidy on iPhone/iPad: logo layers fixed (J and E), arrows off the next card, bigger iPad card, no clouds behind the logo #menu — v0.35.1
 - World 4, Sky Islands, explore-only: floating islands you fly under, wind rivers, airships that carry you, cloud deck, Beacon Spire; four proposed routes #world — v0.35.0
 - World 3, Volcano Islands, explore-only: archipelago, jungle cave behind the falls, lava tube, steam vents, lava run, ship; four proposed routes; generic world code (Terrain) #world — v0.34.0
 - Level maps written into the playbook (5.3): built from the level data so changes always show; fence and bunting drawn; guard check for new props #menu #process — v0.33.3

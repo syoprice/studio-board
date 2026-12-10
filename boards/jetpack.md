@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.37.0 (10 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.37.1 (10 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -24,7 +24,6 @@ Working title only. Prototype v0.37.0 (10 Dec 2026). Guideline: sticky (playbook
 - Sky Islands levels 13-16 from the four proposed routes; airship pad as a moving finish (Airship Chase) #world
 - Wind river sound and a little HUD cue when you're in one #audio
 - Volcano mechanics: lava as a hazard, steam vents that lift you, falling rocks / the eruption, the ship as a moving landing pad #world
-- Painted card pictures for levels 9-12 (screenshots for now; ChatGPT, as for 5-8) #art
 - Painted World 3 menu backdrop (drawn in code for now) #art
 - Pickups discussion: the developer's list (golden coin, fireball, rainbow gem, bubble shield, shooting star, rainbow trail, mystery capsule, golden idol) #pickups
 - Confirm sound on iPhone and iPad (silent switch on and off; Claude app and Safari). If still silent, read the DEV "Test sound" line #bug
@@ -68,6 +67,7 @@ Working title only. Prototype v0.37.0 (10 Dec 2026). Guideline: sticky (playbook
 - Live multiplayer races #later
 
 ## Done
+- Painted card pictures for levels 9-12 (ChatGPT, from Claude's prompts) #art — v0.37.1
 - Volcano Islands levels 9-12 (Island Hopping, The Jungle Run, Volcano Climb, Lava Tube Escape): rings, boost gates, medals, coin trails, racers; land on the rescue ship; World 3 pill, backdrop and photo maps; card screenshots #world — v0.37.0
 - Fix: gap under the floor at the lava tube's crater mouth (could see the world through it); every tunnel mouth now has a sill #world #bug — v0.36.2
 - Volcano Islands polished (developer's files): harbour market, ferns and flowers, lava cracks, shore foam, wildlife; 32% fewer triangles; market solid; Hotshot flames checked #world — v0.36.1

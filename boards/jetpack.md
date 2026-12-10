@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.35.2 (10 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.36.0 (10 Dec 2026). Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -20,6 +20,7 @@ Working title only. Prototype v0.35.2 (10 Dec 2026). Guideline: sticky (playbook
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Fly Hotshot on phone and desktop; tune Ring Boost in Base (kick, push, cap) and its Pit Shop price against the other packs #kits
 - Sky Islands levels 13-16 from the four proposed routes; airship pad as a moving finish (Airship Chase) #world
 - Wind river sound and a little HUD cue when you're in one #audio
 - Volcano Islands levels 9-12 from the four proposed routes (rings, medal times, coin trails, racers), after flying the world #world
@@ -66,6 +67,7 @@ Working title only. Prototype v0.35.2 (10 Dec 2026). Guideline: sticky (playbook
 - Live multiplayer races #later
 
 ## Done
+- Hotshot reworked: Ring Boost (slingshot to the next ring), launch off the pad, double gate boosts, speed cap; 4-16% faster #kits — v0.36.0
 - Menu room on desktop: layout sized by window height for laptops and desktop windows #menu — v0.35.2
 - Menu tidy on iPhone/iPad: logo layers fixed (J and E), arrows off the next card, bigger iPad card, no clouds behind the logo #menu — v0.35.1
 - World 4, Sky Islands, explore-only: floating islands you fly under, wind rivers, airships that carry you, cloud deck, Beacon Spire; four proposed routes #world — v0.35.0

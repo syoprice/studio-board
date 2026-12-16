@@ -1,11 +1,10 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.37.5 (16 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.38.0 (16 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
 - Painted garage backdrop for the Pit Shop (ChatGPT, 4:3, no characters) #art — drawn in code until then; set GARAGE_ART in showroom.ts
-- Decide: Cleddau pickups #art — v0.21.0 trial in the build config. Judge the coin at speed, where the Cloud Cache sits (auto or hand-placed per level) and its 10-coin reward. Keep or drop (delete pickups.ts, the two glbs, art/pickups and the PICKUPS lines).
 - Tune base settings per device type by playing #polish — Build config: fly as phone / tablet / computer, Copy settings, send to Claude for DEVICE_TUNE.
 - three.js in its own file #tech — reviewed 10 Dec (v0.37.3): brings the main file near YouTube's 512 KiB guidance (three.js alone is 674 KiB, still over) but won't speed up the start, and new versions are new packages so caching between updates probably doesn't apply. A separate script once failed in a sandboxed iframe on iPhone: try it on the YouTube test suite before relying on it. Do it before the YouTube submission if the file-size warning matters.
 - Coin-counting and upgrade sounds (finish tally, Pit Shop) #audio — the race coin sound is in (v0.31.0)
@@ -20,13 +19,15 @@ Working title only. Prototype v0.37.5 (16 Dec 2026). Test site: https://jetpack-
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Cloud Cache becomes a mystery box (random prize: coins, a shield, a boost) #pickups
+- Dedicated reward sounds (idol, rainbow trail, shield pop) from ElevenLabs; today they reuse pitched coin/ring sounds #audio
+- Themed helmet models for the world idol sets (Meadow Gold, Glacier Ice, Lava Glow are colours for now) #art
 - Load each world's drawing code only when needed #tech #perf — ~62 KiB today (10-20 ms on iPad): worth it once the worlds grow
 - Fly Hotshot on phone and desktop; tune Ring Boost in Base (kick, push, cap) and its Pit Shop price against the other packs #kits
 - Sky Islands levels 13-16 from the four proposed routes; airship pad as a moving finish (Airship Chase) #world
 - Wind river sound and a little HUD cue when you're in one #audio
 - Volcano mechanics: lava as a hazard, steam vents that lift you, falling rocks / the eruption, the ship as a moving landing pad #world
 - Painted World 3 menu backdrop (drawn in code for now) #art
-- Pickups discussion: the developer's list (golden coin, fireball, rainbow gem, bubble shield, shooting star, rainbow trail, mystery capsule, golden idol) #pickups
 - Confirm sound on iPhone and iPad (silent switch on and off; Claude app and Safari). If still silent, read the DEV "Test sound" line #bug
 - Listen to the race sounds on phone, iPad and desktop; adjust the mix levels (coins quietest; wind) #audio
 - After pack tuning: set each level's medal times against the tuned starter pack on Normal (Easy/Hard follow) #difficulty
@@ -68,6 +69,8 @@ Working title only. Prototype v0.37.5 (16 Dec 2026). Test site: https://jetpack-
 - Live multiplayer races #later
 
 ## Done
+- In-game rewards: Golden Idol per level (world sets unlock helmet finishes), Rainbow Trail, Golden Coins, Bubble Shield (levels 5-12); configurable per level in code/rewards.ts #pickups — v0.38.0
+- Decide: Cleddau pickups: kept (coin model and Cloud Cache on since v0.30.0) #art — v0.30.0
 - Test site deployed automatically after every update (Netlify, labelled with the build), since Claude's viewer refuses iOS 18 #tech — v0.37.5
 - Managed loading: each level gets a loading screen and the countdown waits for it (no beeps over the menu); start-up bar shows progress and the menu appears with every picture ready; the Claude preview shows its loading screen at once #perf #ui — v0.37.4
 - Card pictures load as needed (middle card first, the rest one by one); speed review of the build: sounds already load on the first tap #perf — v0.37.3

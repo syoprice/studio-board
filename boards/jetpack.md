@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.38.0 (16 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.38.1 (16 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -69,6 +69,8 @@ Working title only. Prototype v0.38.0 (16 Dec 2026). Test site: https://jetpack-
 - Live multiplayer races #later
 
 ## Done
+- Rewards art pass, Nintendo style: chibi idol pilot with a light beam, star coins, rainbow road, wobbling bubble shield, sparkles and celebration bursts #pickups — v0.38.1
+- Fix: first-race tip expired behind the loading screen on slow loads #bug — v0.38.1
 - In-game rewards: Golden Idol per level (world sets unlock helmet finishes), Rainbow Trail, Golden Coins, Bubble Shield (levels 5-12); configurable per level in code/rewards.ts #pickups — v0.38.0
 - Decide: Cleddau pickups: kept (coin model and Cloud Cache on since v0.30.0) #art — v0.30.0
 - Test site deployed automatically after every update (Netlify, labelled with the build), since Claude's viewer refuses iOS 18 #tech — v0.37.5

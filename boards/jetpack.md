@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.40.5 (17 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.41.0 (17 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -20,7 +20,7 @@ Working title only. Prototype v0.40.5 (17 Dec 2026). Test site: https://jetpack-
 
 ## Backlog
 - Mystery Box: its own sounds (opening, each prize) from ElevenLabs; today they reuse pitched coin, ring and boost sounds #audio
-- Rewards plan stage 3: a unique gold collectible per level (silhouette on the card), World 1 first: feather, chicken, duck, cup #art
+- Rewards plan stage 3, worlds 2 and 3: gold collectibles for the mountain (gondola, snowflake, lantern, ski boot) and the islands (anchor, banana, flame, jetpack) #art
 - Rainbow Trail sound: rising chimes coin by coin and a chord for the bonus, from sound files #audio
 - Play-test the medal times on levels 10 and 12 (gold/silver re-timed to the autopilot in v0.38.2; bronze unchanged) #levels
 - Dedicated reward sounds (idol, rainbow trail, shield pop) from ElevenLabs; today they reuse pitched coin/ring sounds #audio
@@ -72,6 +72,7 @@ Working title only. Prototype v0.40.5 (17 Dec 2026). Test site: https://jetpack-
 - Live multiplayer races #later
 
 ## Done
+- Rewards plan stage 3, the Meadow: Golden Feather, Chicken, Rubber Duck and Cup in place of the idol, silhouettes on the level cards #art — v0.41.0
 - Mystery Box reel on the screen: an item-box window under the HUD that scrolls the prize icons and lands on yours #pickups — v0.40.5
 - Mystery Box opens within 4.2 m, the size it looks (was 3.2: a pass through its "?" bubbles missed) #pickups — v0.40.4
 - Mystery Box reel: prize icons spin on a wheel in front of the pilot and land on the prize (given as it lands) #pickups — v0.40.3

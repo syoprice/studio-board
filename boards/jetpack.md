@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.40.1 (17 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.40.2 (17 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -72,6 +72,7 @@ Working title only. Prototype v0.40.1 (17 Dec 2026). Test site: https://jetpack-
 - Live multiplayer races #later
 
 ## Done
+- Mystery Box: a big "?" turns inside the glass cube in place of the coin medallion (it read as "coins") #pickups — v0.40.2
 - Mystery Box: a slot-style spin over the pilot when it opens; its "?"s flicker prize icons while it waits #pickups — v0.40.1
 - Rewards plan stage 2: the Cloud Cache is a Mystery Box: 15-coin jackpot, mini-boost or Bubble Shield (not on the Meadow), odds lean to help in 3rd and 4th #pickups — v0.40.0
 - A found idol is no longer shown in its level (was a faint outline) #pickups — v0.39.1

@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.41.1 (17 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.41.2 (17 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -19,10 +19,7 @@ Working title only. Prototype v0.41.1 (17 Dec 2026). Test site: https://jetpack-
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
-- Mystery Box: its own sounds (opening, each prize) from ElevenLabs; today they reuse pitched coin, ring and boost sounds #audio
-- Rainbow Trail sound: rising chimes coin by coin and a chord for the bonus, from sound files #audio
 - Play-test the medal times on levels 10 and 12 (gold/silver re-timed to the autopilot in v0.38.2; bronze unchanged) #levels
-- Dedicated reward sounds (idol, rainbow trail, shield pop) from ElevenLabs; today they reuse pitched coin/ring sounds #audio
 - Themed helmet models for the world idol sets (Meadow Gold, Glacier Ice, Lava Glow are colours for now) #art
 - Load each world's drawing code only when needed #tech #perf — ~62 KiB today (10-20 ms on iPad): worth it once the worlds grow
 - Fly Hotshot on phone and desktop; tune Ring Boost in Base (kick, push, cap) and its Pit Shop price against the other packs #kits
@@ -71,6 +68,7 @@ Working title only. Prototype v0.41.1 (17 Dec 2026). Test site: https://jetpack-
 - Live multiplayer races #later
 
 ## Done
+- Rewards' own sounds (ElevenLabs): golden coin, treasure found, shield pickup and pop, Rainbow Trail bonus, Mystery Box open, reel tick, jackpot, mini-boost #audio — v0.41.2
 - Rewards plan stage 3 complete: a unique gold collectible on every level (gondola, snowflake, lantern, ski boot, anchor, banana, flame, jetpack) #art — v0.41.1
 - Rewards plan stage 3, the Meadow: Golden Feather, Chicken, Rubber Duck and Cup in place of the idol, silhouettes on the level cards #art — v0.41.0
 - Mystery Box reel on the screen: an item-box window under the HUD that scrolls the prize icons and lands on yours #pickups — v0.40.5

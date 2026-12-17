@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.38.1 (16 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.38.2 (17 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -19,6 +19,7 @@ Working title only. Prototype v0.38.1 (16 Dec 2026). Test site: https://jetpack-
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Play-test the medal times on levels 10 and 12 (gold/silver re-timed to the autopilot in v0.38.2; bronze unchanged) #levels
 - Cloud Cache becomes a mystery box (random prize: coins, a shield, a boost) #pickups
 - Dedicated reward sounds (idol, rainbow trail, shield pop) from ElevenLabs; today they reuse pitched coin/ring sounds #audio
 - Themed helmet models for the world idol sets (Meadow Gold, Glacier Ice, Lava Glow are colours for now) #art
@@ -69,6 +70,8 @@ Working title only. Prototype v0.38.1 (16 Dec 2026). Test site: https://jetpack-
 - Live multiplayer races #later
 
 ## Done
+- Jungle Run waterfall: the hidden ring behind the falls removed, the river bend straightened so you arrive lined up with the cave #levels — v0.38.2
+- Rings count when any of you goes through (0.9 m allowance; small tunnel rings on levels 2, 6, 10, 12 were being missed) #feel — v0.38.2
 - Rewards art pass, Nintendo style: chibi idol pilot with a light beam, star coins, rainbow road, wobbling bubble shield, sparkles and celebration bursts #pickups — v0.38.1
 - Fix: first-race tip expired behind the loading screen on slow loads #bug — v0.38.1
 - In-game rewards: Golden Idol per level (world sets unlock helmet finishes), Rainbow Trail, Golden Coins, Bubble Shield (levels 5-12); configurable per level in code/rewards.ts #pickups — v0.38.0

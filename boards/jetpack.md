@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.38.2 (17 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.38.3 (17 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -70,6 +70,7 @@ Working title only. Prototype v0.38.2 (17 Dec 2026). Test site: https://jetpack-
 - Live multiplayer races #later
 
 ## Done
+- Lava Tube Escape: level launch deck and a Rim Station launch strip (hazard stripes, launch plate, runway lights); ring 2 out over the lava lake on one glide into the tube #levels — v0.38.3
 - Jungle Run waterfall: the hidden ring behind the falls removed, the river bend straightened so you arrive lined up with the cave #levels — v0.38.2
 - Rings count when any of you goes through (0.9 m allowance; small tunnel rings on levels 2, 6, 10, 12 were being missed) #feel — v0.38.2
 - Rewards art pass, Nintendo style: chibi idol pilot with a light beam, star coins, rainbow road, wobbling bubble shield, sparkles and celebration bursts #pickups — v0.38.1

@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.38.3 (17 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.39.0 (17 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -19,8 +19,10 @@ Working title only. Prototype v0.38.3 (17 Dec 2026). Test site: https://jetpack-
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Rewards plan stage 2: Cloud Cache becomes a Mystery Box (coin prize, mini-boost, Bubble Shield; no shield on level 4; mini-boost with its own look) #pickups
+- Rewards plan stage 3: a unique gold collectible per level (silhouette on the card), World 1 first: feather, chicken, duck, cup #art
+- Rainbow Trail sound: rising chimes coin by coin and a chord for the bonus, from sound files #audio
 - Play-test the medal times on levels 10 and 12 (gold/silver re-timed to the autopilot in v0.38.2; bronze unchanged) #levels
-- Cloud Cache becomes a mystery box (random prize: coins, a shield, a boost) #pickups
 - Dedicated reward sounds (idol, rainbow trail, shield pop) from ElevenLabs; today they reuse pitched coin/ring sounds #audio
 - Themed helmet models for the world idol sets (Meadow Gold, Glacier Ice, Lava Glow are colours for now) #art
 - Load each world's drawing code only when needed #tech #perf — ~62 KiB today (10-20 ms on iPad): worth it once the worlds grow
@@ -70,6 +72,7 @@ Working title only. Prototype v0.38.3 (17 Dec 2026). Test site: https://jetpack-
 - Live multiplayer races #later
 
 ## Done
+- Rewards plan stage 1: at most two specials per level, placed by rules (in view 1.5 s, 25 m clear), coin trails cut (21-71 coins, was up to 146), Cloud Cache per level, finish and clean pay by world #pickups — v0.39.0
 - Lava Tube Escape: level launch deck and a Rim Station launch strip (hazard stripes, launch plate, runway lights); ring 2 out over the lava lake on one glide into the tube #levels — v0.38.3
 - Jungle Run waterfall: the hidden ring behind the falls removed, the river bend straightened so you arrive lined up with the cave #levels — v0.38.2
 - Rings count when any of you goes through (0.9 m allowance; small tunnel rings on levels 2, 6, 10, 12 were being missed) #feel — v0.38.2

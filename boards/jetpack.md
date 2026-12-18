@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.41.2 (17 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.42.0 (18 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -10,7 +10,6 @@ Working title only. Prototype v0.41.2 (17 Dec 2026). Test site: https://jetpack-
 - Coin-counting and upgrade sounds (finish tally, Pit Shop) #audio — the race coin sound is in (v0.31.0)
 - Tune racer times and catch-up on all four levels by playing #polish — Medals set from autopilot times (L1 38/45/58, L2 50/59/72, L3 52/61/75, L4 62/72/86).
 - Name and look the racers #art — Bo, Sia, Goldie are placeholders.
-- Background music #blocker — Playgama 3.3.1: the game needs background music as well as sound effects. A Suno track, streamed like Clean Sweep's.
 - Name check #blocker — "Jetpack" is a working title. Check web, app stores and UK IPO classes 9/41/42 before any public build.
 
 ## Doing
@@ -19,6 +18,7 @@ Working title only. Prototype v0.41.2 (17 Dec 2026). Test site: https://jetpack-
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Results jingle: a short victory sting for the finish screen (Suno sound or ElevenLabs) #audio
 - Play-test the medal times on levels 10 and 12 (gold/silver re-timed to the autopilot in v0.38.2; bronze unchanged) #levels
 - Themed helmet models for the world idol sets (Meadow Gold, Glacier Ice, Lava Glow are colours for now) #art
 - Load each world's drawing code only when needed #tech #perf — ~62 KiB today (10-20 ms on iPad): worth it once the worlds grow
@@ -68,6 +68,7 @@ Working title only. Prototype v0.41.2 (17 Dec 2026). Test site: https://jetpack-
 - Live multiplayer races #later
 
 ## Done
+- Music (Suno): menu theme plus a race track per world (Meadow Valley, Snowcap Mountain, Volcano Islands), seamless loops; meets Playgama 3.3.1 #audio — v0.42.0
 - Rewards' own sounds (ElevenLabs): golden coin, treasure found, shield pickup and pop, Rainbow Trail bonus, Mystery Box open, reel tick, jackpot, mini-boost #audio — v0.41.2
 - Rewards plan stage 3 complete: a unique gold collectible on every level (gondola, snowflake, lantern, ski boot, anchor, banana, flame, jetpack) #art — v0.41.1
 - Rewards plan stage 3, the Meadow: Golden Feather, Chicken, Rubber Duck and Cup in place of the idol, silhouettes on the level cards #art — v0.41.0

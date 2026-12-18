@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.42.0 (18 Dec 2026). Test site: https://jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.43.0 (18 Dec 2026). Test site: https://test--jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -18,6 +18,8 @@ Working title only. Prototype v0.42.0 (18 Dec 2026). Test site: https://jetpack-
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
+- Finish screen stage 2: coins fly into the wallet, collectible silhouette flips to gold, "Unlocked!" banner above Fly, sunburst behind a first gold #ui
+- Finish screen stage 3: the pilot reacts to the result (jump for gold, fist pump, shrug in 4th), solo-level celebration #ui
 - Results jingle: a short victory sting for the finish screen (Suno sound or ElevenLabs) #audio
 - Play-test the medal times on levels 10 and 12 (gold/silver re-timed to the autopilot in v0.38.2; bronze unchanged) #levels
 - Themed helmet models for the world idol sets (Meadow Gold, Glacier Ice, Lava Glow are colours for now) #art
@@ -68,6 +70,7 @@ Working title only. Prototype v0.42.0 (18 Dec 2026). Test site: https://jetpack-
 - Live multiplayer races #later
 
 ## Done
+- Finish screen stage 1: build-up sounds, pay in tiers (Race line, bonus chips, big moments), shield/box/all-rings chips, smarter next goal (Pit Shop button, hidden collectible), Rematch names the reason #ui — v0.43.0
 - Music (Suno): menu theme plus a race track per world (Meadow Valley, Snowcap Mountain, Volcano Islands), seamless loops; meets Playgama 3.3.1 #audio — v0.42.0
 - Rewards' own sounds (ElevenLabs): golden coin, treasure found, shield pickup and pop, Rainbow Trail bonus, Mystery Box open, reel tick, jackpot, mini-boost #audio — v0.41.2
 - Rewards plan stage 3 complete: a unique gold collectible on every level (gondola, snowflake, lantern, ski boot, anchor, banana, flame, jetpack) #art — v0.41.1

@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.44.1 (18 Dec 2026). Test site: https://test--jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.44.2 (20 Dec 2026). Test site: https://test--jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -70,6 +70,7 @@ Working title only. Prototype v0.44.1 (18 Dec 2026). Test site: https://test--je
 - Live multiplayer races #later
 
 ## Done
+- Dev menu: Start over button (two taps wipe progress, keeps tuning) #tools — v0.44.2
 - Test site: music streams beside the page instead of inside it (first menu stuttered on iPad; page 7.9 → 3.8 MB) #tech — v0.44.1
 - First gift: the Bumbleboost helmet free after the first Level 1 finish; goal bar takes you to it in the Pit Shop, "New!" badge #rewards — v0.44.0
 - Finish screen: one chip for a first medal with the lower medals' bonuses added in ("First gold! +190") #ui — v0.43.1

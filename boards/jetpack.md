@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.45.0 (31 Dec 2026). Test site: https://jetpack-jamboree-test.pages.dev (also https://test--jetpack-jamboree-test.netlify.app) Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.45.1 (31 Dec 2026). Test site: https://jetpack-jamboree-test.pages.dev (also https://test--jetpack-jamboree-test.netlify.app) Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -18,7 +18,6 @@ Working title only. Prototype v0.45.0 (31 Dec 2026). Test site: https://jetpack-
 - More courses with rising difficulty #blocker — Level 1 (Meadow Cup) is in as a grey-box; more levels to come. Playgama 3.1.2 wants increasing difficulty.
 
 ## Backlog
-- Racer chatter stage 2: a gibberish voice per racer (ElevenLabs files), panned to their side #audio
 - Racer chatter stage 3: spoken English for the podium and rare lines #audio
 - Finish screen stage 2: coins fly into the wallet, collectible silhouette flips to gold, "Unlocked!" banner above Fly, sunburst behind a first gold #ui
 - Finish screen stage 3: the pilot reacts to the result (jump for gold, fist pump, shrug in 4th), solo-level celebration #ui
@@ -72,6 +71,7 @@ Working title only. Prototype v0.45.0 (31 Dec 2026). Test site: https://jetpack-
 - Live multiplayer races #later
 
 ## Done
+- Racer chatter stage 2: a gibberish voice per racer for each comment, panned to their side #audio — v0.45.1
 - Test site on Cloudflare Pages too: jetpack-jamboree-test.pages.dev, no monthly deploy credits #tools — v0.45.0
 - Racer chatter stage 1 (text): Goldie, Bo and Sia comment on passes, the start, close finishes and the podium; bubbles and edge chips #fun — v0.45.0
 - iPhone: score card blinked as it slid in (masked ticket now keeps its own layer); to confirm on device #bug — v0.44.4

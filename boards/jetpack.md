@@ -1,6 +1,6 @@
 # Jetpack
 Repo: syoprice/playables-studio · games/jetpack · branch jetpack-prototype
-Working title only. Prototype v0.45.0 (31 Dec 2026). Test site: https://test--jetpack-jamboree-test.netlify.app Guideline: sticky (playbook 5.2). Sound style: cute and playful.
+Working title only. Prototype v0.45.0 (31 Dec 2026). Test site: https://jetpack-jamboree-test.pages.dev (also https://test--jetpack-jamboree-test.netlify.app) Guideline: sticky (playbook 5.2). Sound style: cute and playful.
 
 ## Next
 - Tune prices, upgrade steps and kit abilities by playing (economy.ts, kits.ts; spreadsheet "Pit Shop economy proposal") #design
@@ -72,6 +72,7 @@ Working title only. Prototype v0.45.0 (31 Dec 2026). Test site: https://test--je
 - Live multiplayer races #later
 
 ## Done
+- Test site on Cloudflare Pages too: jetpack-jamboree-test.pages.dev, no monthly deploy credits #tools — v0.45.0
 - Racer chatter stage 1 (text): Goldie, Bo and Sia comment on passes, the start, close finishes and the podium; bubbles and edge chips #fun — v0.45.0
 - iPhone: score card blinked as it slid in (masked ticket now keeps its own layer); to confirm on device #bug — v0.44.4
 - After the race: Pit Shop Back goes to the menu, centred on the level to fly next (ad break kept) #ui — v0.44.3
